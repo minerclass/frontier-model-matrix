@@ -1,0 +1,43 @@
+{
+  "id": "openai-gpt-6-2",
+  "title": "OpenAI GPT-6.2 Astra and Sol",
+  "publisher": "OpenAI",
+  "readOn": "2026-12-12",
+  "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+  "kind": "Company claim",
+  "summary": "The 17 Nov 2026 launch post for GPT-6.2 Astra and GPT-6.2 Sol. The comparison charts on that page did not render as numbers in the page text, so only figures printed in prose are stored.",
+  "howItCompiles": [
+    "Read https://openai.com/index/introducing-gpt-6-2-astra-sol/ on 12 Dec 2026.",
+    "API prices on that page: Astra $8 input, $0.40 cached input, $40 output per million tokens. Sol keeps GPT-6.1 Sol's $2, $0.10, and $10.",
+    "Both models are in ChatGPT Work and Codex for Plus, Pro, Enterprise, and Edu, and in the API as gpt-6.2-astra and gpt-6.2-sol."
+  ],
+  "limits": [
+    "The benchmark charts are marked Loading in the fetched page, so their cell values are not transcribed. The same gap is noted in the Claude Code compilation of 19 Nov 2026.",
+    "Relative claims are not turned into scores. The post says Agents' Last Exam is 5.2 points above GPT-6 Astra and 5.5 points above Claude Fable 5.2, Terminal-Bench-Science 0.1 is 9 points above GPT-6 Astra, FrontierCode 2.0 puts Sol within 0.5 points of Astra, GDPval v2 is up 6.2 points from GPT-6 Astra and 5.3 points from GPT-6.1 Sol, and Harvey LAB-AA more than doubles Fable 5.2. None of those sentences prints the new absolute.",
+    "AA-AnalystAgent prints one model only."
+  ],
+  "benchmarks": [
+    {
+      "id": "aa-3d",
+      "name": "AA-3D",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis blinded preference Elo for interactive 3D experiences, printed in the GPT-6.2 prose.",
+      "rows": [
+        {"modelId": "gpt-6-2-astra", "score": 1318, "origin": "quoted", "sourceDate": "2026-11-17", "note": "OpenAI cites Artificial Analysis and prints 1,318 Elo. Effort is not named."},
+        {"modelId": "claude-fable-5-2", "score": 1271, "origin": "quoted", "sourceDate": "2026-11-17", "note": "Printed on the GPT-6.2 post as 1,271 Elo."},
+        {"modelId": "gpt-6-2-sol", "score": 1259, "origin": "quoted", "sourceDate": "2026-11-17", "note": "Printed on the GPT-6.2 post as 1,259 Elo."}
+      ]
+    },
+    {
+      "id": "aa-analyst-agent",
+      "name": "AA-AnalystAgent",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis spreadsheet and report questions, as described on the GPT-6.2 post.",
+      "rows": [
+        {"modelId": "gpt-6-2-astra", "score": 62.5, "origin": "quoted", "sourceDate": "2026-11-17", "note": "62.5% correct on all five independent attempts. No other model's score is printed."}
+      ]
+    }
+  ]
+}

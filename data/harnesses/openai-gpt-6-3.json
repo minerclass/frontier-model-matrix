@@ -1,0 +1,163 @@
+{
+  "id": "openai-gpt-6-3",
+  "title": "OpenAI GPT-6.3 Astra",
+  "publisher": "OpenAI",
+  "readOn": "2026-12-12",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "kind": "Company claim",
+  "summary": "The 11 Dec 2026 launch table for GPT-6.3 Astra, plus two internal evaluations of persistent mode. API prices are unchanged from GPT-6.2 Astra.",
+  "howItCompiles": [
+    "The nine-row table is printed on https://openai.com/index/introducing-gpt-6-3-astra/, read 12 Dec 2026.",
+    "The table does not name a reasoning effort. A later sentence says medium effort is highest and cheapest on key benchmarks and does not print those scores, so they are not stored.",
+    "Cost per task is the dollar figure in the same cell. A dash means the post printed no cost, not zero.",
+    "Persistent mode is a separate setting from max effort. Both scores are stored."
+  ],
+  "limits": [
+    "Terminal-Bench 4.1 on this table is not merged with Google's cheating-adjusted Terminal-Bench 4.1. OpenAI does not say the score is cheating-adjusted or name the harness. Neon is 61.2% here and 65.2% on Google's cheating-adjusted row.",
+    "AA Intelligence Index v5.0.2 is not v5.0 or v5.0.1.",
+    "Vals Index v2.3 is not v2.2.",
+    "FrontierCode-AA 2.0 on this table is kept off the FrontierCode 2.0 leaderboard id and off FrontierCode 2.0-AA, because OpenAI does not describe the harness.",
+    "Data Science is labeled internal. KernelGen 1P and the mathematics set are also internal.",
+    "Julius DeepFinance has no Gemini 4 Neon cell."
+  ],
+  "benchmarks": [
+    {
+      "id": "vals-index-v2-3",
+      "name": "Vals Index v2.3",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Professional-work index on the GPT-6.3 launch table.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 71.7, "costUsd": 15.94, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. Effort not named."},
+        {"modelId": "claude-fable-5-2", "score": 70.4, "costUsd": 17.93, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gemini-4-neon", "score": 69.8, "costUsd": 7.36, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "claude-opus-5-5", "score": 68.6, "costUsd": 24.93, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "aa-intelligence-index-v5-0-2",
+      "name": "AA Intelligence Index v5.0.2",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Intelligence Index v5.0.2 on the GPT-6.3 launch table. Kept separate from v5.0 and v5.0.1.",
+      "rows": [
+        {"modelId": "claude-fable-5-2", "score": 64.8, "costUsd": 26.54, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gpt-6-3-astra", "score": 64.0, "costUsd": 6.13, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. Effort not named."},
+        {"modelId": "gemini-4-neon", "score": 61.5, "costUsd": 6.44, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table. Not the v5.0.1 score of 61 on Google's Neon card."},
+        {"modelId": "claude-opus-5-5", "score": 59.1, "costUsd": 10.04, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "terminal-bench-4-1-openai",
+      "name": "Terminal-Bench 4.1 (OpenAI launch table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Agentic-coding Terminal-Bench 4.1 on the GPT-6.3 table. Not merged with the cheating-adjusted leaderboard row.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 67.3, "costUsd": 4.40, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. The prose says this is above Neon and Fable 5.2 at one-tenth of Fable's cost per task."},
+        {"modelId": "claude-opus-5-5", "score": 65.8, "costUsd": 14.30, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "claude-fable-5-2", "score": 65.8, "costUsd": 49.98, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gemini-4-neon", "score": 61.2, "costUsd": 5.82, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table. Google's cheating-adjusted Neon cell is 65.2%."}
+      ]
+    },
+    {
+      "id": "frontiercode-aa-2-0-openai",
+      "name": "FrontierCode-AA 2.0 (OpenAI launch table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "FrontierCode-AA 2.0 as labeled on the GPT-6.3 table.",
+      "rows": [
+        {"modelId": "claude-fable-5-2", "score": 48.8, "costUsd": 43.37, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gpt-6-3-astra", "score": 48.4, "costUsd": 7.78, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. Effort not named."},
+        {"modelId": "claude-opus-5-5", "score": 46.9, "costUsd": 13.46, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gemini-4-neon", "score": 44.4, "costUsd": 8.65, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "vals-code-migration-v1-1",
+      "name": "Vals Code Migration v1.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Vals AI code-migration benchmark on the GPT-6.3 launch table.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 89.6, "costUsd": 46.77, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. The prose calls 89.6% a new high."},
+        {"modelId": "claude-fable-5-2", "score": 85.8, "costUsd": 68.68, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "claude-opus-5-5", "score": 80.5, "costUsd": 72.30, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gemini-4-neon", "score": 75.8, "costUsd": 18.09, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "terminal-bench-science-0.1",
+      "name": "Terminal-Bench Science 0.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Scientific-research row on the GPT-6.3 launch table.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 78.9, "costUsd": 10.28, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. Effort not named."},
+        {"modelId": "claude-fable-5-2", "score": 74.6, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell. The post prints no cost. The 17 Nov GPT-6.2 footnote says Anthropic reported 74.6% at max in Claude Code."},
+        {"modelId": "gemini-4-neon", "score": 70.5, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell. The post prints no cost. Matches Google's own 70.5%."},
+        {"modelId": "claude-opus-5-5", "score": 63.3, "costUsd": 23.21, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "harvey-lab-aa-v1-1",
+      "name": "Harvey Legal Agent Benchmark-AA v1.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Multi-step legal tasks on the GPT-6.3 table. Kept off the earlier Harvey LAB-AA id, which did not print a version.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 17.5, "costUsd": 13.22, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. Effort not named."},
+        {"modelId": "claude-fable-5-2", "score": 7.2, "costUsd": 39.84, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "gemini-4-neon", "score": 5.8, "costUsd": 7.57, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "claude-opus-5-5", "score": 4.2, "costUsd": 17.93, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "julius-deepfinance",
+      "name": "Julius DeepFinance",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Deal-analysis benchmark on the GPT-6.3 launch table. Neon has no cell.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 64.7, "costUsd": 5.99, "origin": "measured", "sourceDate": "2026-12-11", "note": "Launch table. Effort not named."},
+        {"modelId": "claude-fable-5-2", "score": 62.0, "costUsd": 37.77, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."},
+        {"modelId": "claude-opus-5-5", "score": 54.8, "costUsd": 8.63, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on the GPT-6.3 table."}
+      ]
+    },
+    {
+      "id": "openai-data-science-internal",
+      "name": "Data Science (OpenAI internal)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "OpenAI's internal business-data-analysis evaluation on the GPT-6.3 launch table.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "score": 51.0, "costUsd": 13.83, "origin": "measured", "sourceDate": "2026-12-11", "note": "Internal evaluation, printed on the launch table."},
+        {"modelId": "gemini-4-neon", "score": 45.7, "costUsd": 5.24, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on OpenAI's internal table."},
+        {"modelId": "claude-fable-5-2", "score": 43.5, "costUsd": 42.31, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on OpenAI's internal table."},
+        {"modelId": "claude-opus-5-5", "score": 38.9, "costUsd": 15.74, "origin": "quoted", "sourceDate": "2026-12-11", "note": "Competitor cell on OpenAI's internal table."}
+      ]
+    },
+    {
+      "id": "openai-math-research-internal",
+      "name": "OpenAI mathematics research set (internal)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Difficult mathematical research problems that were open when first posed. Up to 24 hours in persistent mode.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "effort": "Persistent", "score": 78.5, "origin": "measured", "sourceDate": "2026-12-11", "note": "Persistent mode, up to 24 hours per problem."},
+        {"modelId": "gpt-6-3-astra", "effort": "Max", "score": 67.3, "origin": "measured", "sourceDate": "2026-12-11", "note": "Max effort on the same internal set."}
+      ]
+    },
+    {
+      "id": "kernelgen-1p",
+      "name": "KernelGen 1P (OpenAI internal)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "OpenAI's internal benchmark for writing correct, high-performance kernels for custom AI hardware.",
+      "rows": [
+        {"modelId": "gpt-6-3-astra", "effort": "Persistent", "score": 76.5, "origin": "measured", "sourceDate": "2026-12-11", "note": "Persistent mode."},
+        {"modelId": "gpt-6-3-astra", "effort": "Max", "score": 60.8, "origin": "measured", "sourceDate": "2026-12-11", "note": "Max effort on the same internal benchmark."}
+      ]
+    }
+  ]
+}

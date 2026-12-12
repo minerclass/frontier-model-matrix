@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Revision 4: Neon, GPT-6.2, GPT-6.3, and Muse Ember 1.1",
+    "harness": "google-neon-card",
+    "note": "Adds Gemini 4 Neon (18 Nov), GPT-6.2 Astra and Sol (17 Nov), GPT-6.3 Astra (11 Dec), and Muse Ember 1.1 (8 Dec) from the labs' own pages. GPT-6.2 chart images did not render as numbers and were not transcribed."
+  },
+  {
+    "date": "2026-12-11",
+    "title": "GPT-6.3 Astra",
+    "harness": "openai-gpt-6-3",
+    "note": "OpenAI's flagship launch table, including Vals Index v2.3, AA Intelligence Index v5.0.2, and persistent-mode scores on two internal evaluations."
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Muse Ember 1.1",
+    "harness": "meta-muse-ember-1-1",
+    "note": "Meta's efficiency update. API price after 15 Dec 2026 is $0.07 / $0.35 per million tokens."
+  },
+  {
+    "date": "2026-11-18",
+    "title": "Gemini 4 Neon",
+    "harness": "google-neon-card",
+    "note": "Google DeepMind model adapted from Carbon, $3 / $0.15 cached / $15 per million tokens."
+  },
+  {
+    "date": "2026-11-17",
+    "title": "GPT-6.2 Astra and GPT-6.2 Sol",
+    "harness": "openai-gpt-6-2",
+    "note": "OpenAI launch post. Only AA-3D Elo and the AA-AnalystAgent 62.5% cell were printed as absolutes in the prose."
+  },
+  {
     "date": "2026-11-13",
     "title": "Revision 3: visual atlas, dark-mode toggle & Oct–Nov frontier update",
     "harness": "cursorbench",

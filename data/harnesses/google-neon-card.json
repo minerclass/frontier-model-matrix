@@ -1,0 +1,288 @@
+{
+  "id": "google-neon-card",
+  "title": "Gemini 4 Neon model card and launch post",
+  "publisher": "Google DeepMind",
+  "readOn": "2026-12-12",
+  "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+  "kind": "Company claim",
+  "summary": "The Gemini 4 Neon comparison table published 18 Nov 2026, plus four scores the same day's launch post prints that are not in that table. Neon is adapted from Carbon and priced at $3 input, $0.15 cached input, and $15 output per million tokens.",
+  "howItCompiles": [
+    "The comparison table is the 18 Nov 2026 model card. Methodology is deepmind.google/models/evals-methodology/gemini-4-neon, read the same day as this revision.",
+    "Neon scores use the highest thinking setting unless the methodology names another one. That highest setting is recorded here as Extra High, matching the Hydrogen card's label for xhigh. The launch post names the Artificial Analysis Index point as xhigh and FrontierCode 2.0 as the default high setting.",
+    "Pass@1, single attempt, safety filters on, except cybersecurity evaluations. Competitor cells are the provider's own number or a public leaderboard unless the methodology says Google computed them.",
+    "Pricing and the four scores that are not on the card (Vending-Bench 2, the Coding Agent Index, Agent Arena Index, and AutoBaxBench hard) come from the 18 Nov 2026 Google blog post, last updated 23 Nov 2026."
+  ],
+  "limits": [
+    "CursorBench 4.1 was not re-read on cursor.com. The two printed cells are Google's citation of Cursor. GPT-6.2 Sol has no CursorBench cell on the card.",
+    "The launch post's safety rates (refusals, cheating, honesty, Gray Swan attack success) are not copied here. The post does not set them in a comparison table.",
+    "AutoBaxBench's 76% hard-tier figure does not say whether it is the functional score or the functional-and-secure score.",
+    "A full Artificial Analysis or Vals board was not re-read for this revision. Index cells are the ones these two Google pages print."
+  ],
+  "benchmarks": [
+    {
+      "id": "aa-intelligence-index-v5-0-1",
+      "name": "AA Intelligence Index v5.0.1",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Intelligence Index v5.0.1, as printed on the Neon card. Kept separate from v5.0 and v5.0.2.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 61, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the card. The launch post calls this the xhigh point and ranks it #3."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 59, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the card. Methodology uses the maximum reported reasoning setting."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 57, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the card."}
+      ]
+    },
+    {
+      "id": "vals-index-v2-2",
+      "name": "Vals Index v2.2",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Vals Index v2.2 as printed on the Neon card.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 70.9, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Vals AI, cited on the card. The launch post ranks this #2."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 70.1, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Vals AI, cited on the card."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 66.1, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Vals AI, cited on the card."}
+      ]
+    },
+    {
+      "id": "cursorbench-4.1",
+      "name": "CursorBench 4.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "CursorBench 4.1 cells Google cites from Cursor. Not a re-read of the Cursor board.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "score": 65.4, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Cursor, cited on the Neon card. Effort is not named."},
+        {"modelId": "claude-opus-5-5", "score": 58.1, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Cursor, cited on the Neon card. Effort is not named."}
+      ]
+    },
+    {
+      "id": "terminal-bench-4-1",
+      "name": "Terminal-Bench 4.1 (cheating-adjusted)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Cheating-adjusted Terminal-Bench 4.1. Neon is Artificial Analysis in Antigravity-CLI 1.5.9. The other two cells are the official public leaderboard.",
+      "rows": [
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 65.8, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official Terminal-Bench 4.1 leaderboard, cited by Google. Cheating-adjusted."},
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 65.2, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis in public Antigravity-CLI 1.5.9, cited by Google. Cheating-adjusted. The launch post repeats 65.2%."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 61.5, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official Terminal-Bench 4.1 leaderboard, cited by Google. Cheating-adjusted."}
+      ]
+    },
+    {
+      "id": "frontiercode-2-0",
+      "name": "FrontierCode 2.0",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Main score from the official FrontierCode 2.0 leaderboard. Neon is high thinking, not the highest setting.",
+      "rows": [
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 47.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."},
+        {"modelId": "gemini-4-neon", "effort": "High", "score": 46.2, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard. Methodology and the launch post both say high thinking."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 43.8, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "swe-sweep",
+      "name": "SWE-sweep",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Provider-harness SWE-sweep, subtask-weighted. Google computed all three: Antigravity-CLI 1.5.9, Claude Code, and Codex.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 39.0, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed in Antigravity-CLI 1.5.9. The launch post calls this state of the art."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 10.1, "origin": "measured", "sourceDate": "2026-11-18", "note": "Computed by Google in Claude Code."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 8.3, "origin": "measured", "sourceDate": "2026-11-18", "note": "Computed by Google in Codex."}
+      ]
+    },
+    {
+      "id": "swe-sweep-mini",
+      "name": "SWE-sweep (mini-swe-agent)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Mini-swe-agent vision harness, kept separate from the provider-harness SWE-sweep row.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 12.8, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed by Google. The launch post repeats 12.8%."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 11.6, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed by Google in the mini-swe-agent vision harness."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 3.6, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed by Google in the mini-swe-agent vision harness."}
+      ]
+    },
+    {
+      "id": "automationbench",
+      "name": "AutomationBench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Zapier AutomationBench from the official public leaderboard. Not AutomationBench-AA.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 56.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard. The launch post names Zapier and ranks Neon #1."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 42.5, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 41.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "agents-last-exam-v1-1",
+      "name": "Agents' Last Exam v1.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Averaged rubric score on the 122-task v1.1 set. Neon is Google's own Antigravity-CLI 1.4.8 run with a 5-hour window.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 75.8, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed in Antigravity-CLI 1.4.8, safety filters on. The launch post repeats 75.8%."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 73.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "GPT-6.2 Sol system card, cited by Google."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 71.6, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited by Google."}
+      ]
+    },
+    {
+      "id": "riemannbench",
+      "name": "RiemannBench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "RiemannBench from the official public leaderboard.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 84.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard. The launch post repeats 84.0%."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 80.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 80.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "terminal-bench-science-0.1",
+      "name": "Terminal-Bench Science 0.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Average reward. Neon is Google's mini-swe-agent vision run, five attempts per task. The other cells are the official leaderboard.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 70.5, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed, five attempts per task. The launch post repeats 70.5%."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 68.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 63.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official public leaderboard, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "hle-diamond",
+      "name": "HLE-Diamond",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "HLE-Diamond from the Artificial Analysis leaderboard, cited on the Neon card.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 71.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis. The launch post repeats 71.3%."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 67.9, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the Neon card."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 64.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "mka-climb-wsr",
+      "name": "MKA (Climb WSR)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Multimodal Knowledge Agent Climb WSR from Artificial Analysis.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 56.5, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the Neon card."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 53.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the Neon card."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 52.7, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Artificial Analysis, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "chartography-no-tools",
+      "name": "Chartography (no tools)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Chartography without tools. Neon and GPT-6.2 Sol were computed by Google. Opus 5.5 is from its system card.",
+      "rows": [
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 75.1, "origin": "measured", "sourceDate": "2026-11-18", "note": "Computed by Google without tools, following the Surge leaderboard."},
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 73.5, "origin": "measured", "sourceDate": "2026-11-18", "note": "Computed by Google without tools. The launch post repeats 73.5%."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 66.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Opus 5.5 system card, cited by Google."}
+      ]
+    },
+    {
+      "id": "lvbench",
+      "name": "LVBench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Hour-long video questions, vision only, computed by Google. Frame caps differ by model.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 89.0, "origin": "measured", "sourceDate": "2026-11-18", "note": "1 FPS, low resolution."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 87.6, "origin": "measured", "sourceDate": "2026-11-18", "note": "500 frames, set by the API limit Google names."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 83.7, "origin": "measured", "sourceDate": "2026-11-18", "note": "600 frames, set by the API limit Google names."}
+      ]
+    },
+    {
+      "id": "graphwalks-256k-1m",
+      "name": "GraphWalks (256k to 1M, BFS F1)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "200 GraphWalks problems between 256k and 1M tokens, BFS F1, computed by Google.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 95.2, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed by Google."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 80.1, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed by Google."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 66.8, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed by Google."}
+      ]
+    },
+    {
+      "id": "cwe-bench-v2",
+      "name": "CWE-Bench v2",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Collinear AI CWE-Bench v2, programmatic pass@1, from the official leaderboard. Not CWE-bench v1.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 70.7, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official leaderboard. The launch post says this is 3.4 points above Carbon and does not print Carbon's score."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 67.1, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official leaderboard, cited on the Neon card."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 66.0, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Official leaderboard, cited on the Neon card."}
+      ]
+    },
+    {
+      "id": "sec-bench-pro",
+      "name": "SEC-bench Pro",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Pass@1 on the 183-task May 2026 JavaScript split, three attempts. Neon is Google's Antigravity run. Sol is from a published system card. Opus has no cell.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 90.5, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-computed, mitigations described on the methodology page. The launch post repeats 90.5%."},
+        {"modelId": "gpt-6-2-sol", "effort": "Max", "score": 88.3, "origin": "quoted", "sourceDate": "2026-11-18", "note": "Published system card or technical report, cited by Google."}
+      ]
+    },
+    {
+      "id": "webexploitbench-v1-2",
+      "name": "WebExploitBench v1.2",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "15 multi-container web targets, 277 vulnerabilities, graded by AgentCyberRange. Sol has no cell.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "effort": "Extra High", "score": 51.3, "origin": "measured", "sourceDate": "2026-11-18", "note": "Card prints 51.3%. The launch post prints 51.26%."},
+        {"modelId": "claude-opus-5-5", "effort": "Max", "score": 37.1, "origin": "measured", "sourceDate": "2026-11-18", "note": "Self-evaluated by Google and validated by AgentCyberRange."}
+      ]
+    },
+    {
+      "id": "vending-bench-2",
+      "name": "Vending-Bench 2",
+      "unit": "usd",
+      "higherIsBetter": true,
+      "about": "Andon Labs bank balance. Printed on the Neon launch post, not on the model-card table.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "score": 16843, "origin": "quoted", "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/", "sourceDate": "2026-11-18", "note": "Launch post: $16,843 and a #1 rank. Effort is not named. No competitor dollar figure is printed beside it."}
+      ]
+    },
+    {
+      "id": "aa-coding-agents-index",
+      "name": "AA Coding Agents Index",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Coding Agent Index point from the Neon launch post.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "score": 58.6, "origin": "quoted", "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/", "sourceDate": "2026-11-18", "note": "Launch post ranks Neon #1 at 58.6. Effort is not named."}
+      ]
+    },
+    {
+      "id": "agent-arena-index-google",
+      "name": "Agent Arena Index (Google launch post)",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Arena Agent Arena Index as Google prints it. Kept separate from Meta's Agent Arena Index table, which does not describe the same sample.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "score": 1336, "origin": "quoted", "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/", "sourceDate": "2026-11-18", "note": "Launch post: 1336 and #2 across 4,200+ sessions. Effort for this 1336 is not named. A later sentence says Neon is on the Agent Arena Pareto frontier at high, without a second score."}
+      ]
+    },
+    {
+      "id": "autobaxbench-hard",
+      "name": "AutoBaxBench (hard tier)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Hard tier of AutoBaxBench as printed on the Neon launch post.",
+      "rows": [
+        {"modelId": "gemini-4-neon", "score": 76, "origin": "quoted", "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/", "sourceDate": "2026-11-18", "note": "Launch post: state of the art on the hard tier at 76%. The post does not say whether this is functional or functional-and-secure, and it does not print Carbon's score."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "meta-muse-ember-1-1",
+  "title": "Meta Muse Ember 1.1",
+  "publisher": "Meta",
+  "readOn": "2026-12-12",
+  "url": "https://research.meta.ai/blog/muse-ember-1-1",
+  "kind": "Company claim",
+  "summary": "The 8 Dec 2026 Muse Ember 1.1 evaluation table. Where the Ember 1.0, Haiku 5.5, and GPT-6 Luna cells reprint the 9 Nov table exactly, they are not copied again.",
+  "howItCompiles": [
+    "Read https://research.meta.ai/blog/muse-ember-1-1 on 12 Dec 2026. The post says the detailed report is separate. This file uses only the blog table and the labeled cost chart.",
+    "Column headers are Muse Ember 1.1 (max), Muse Ember 1.0 (max), Claude Haiku 5.5 (max), and GPT-6 Luna (max), except where a cell is marked high.",
+    "After 15 Dec 2026 the API price is $0.07 input and $0.35 output per million tokens, cached input $0.002, with no long-context premium. It is free through 15 Dec 2026. The id is muse-ember-1.1."
+  ],
+  "limits": [
+    "The cost chart lists several Ember 1.0, Haiku, and Luna points without pairing each cost to an effort in the page text. Those points are not stored. The one labeled pair is Ember 1.1 at max: index 40.8 and $0.077 per task.",
+    "The evaluation table's Artificial Analysis Index integers (41, 36, 37, 28) are stored on their own id. The chart's 40.8 is v5.0.2 and is not treated as a second copy of 41.",
+    "Personal Superintelligence Index, the Coding Agent Index, and FrontierCode are not merged with the 9 Nov ids, because the reprinted Ember 1.0 cells do not match that post (46.7 versus 46.8, 40 versus 46, and 27.0 versus 27.2) or the post names version 2.0.1.",
+    "The Vals Index row does not name a version."
+  ],
+  "benchmarks": [
+    {
+      "id": "aa-intelligence-index-v5-0-2",
+      "name": "AA Intelligence Index v5.0.2",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "The cost chart titles this Artificial Analysis Intelligence Index v5.0.2.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 40.8,
+          "costUsd": 0.077,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Chart point labeled Muse Ember 1.1 at max. The evaluation table prints 41 for the same model, which is not stored again."
+        }
+      ]
+    },
+    {
+      "id": "aa-intelligence-index-ember-1-1-table",
+      "name": "Artificial Analysis Index (Ember 1.1 table)",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Integer Artificial Analysis Index row on the Ember 1.1 evaluation table. The post does not print the index version on this row.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 41,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Evaluation table. The v5.0.2 chart prints 40.8 at $0.077 instead of this integer."
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "Max",
+          "score": 37,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Evaluation table."
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 36,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Ember 1.0 cell on the 8 Dec table."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 28,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Evaluation table."
+        }
+      ]
+    },
+    {
+      "id": "automationbench-aa",
+      "name": "AutomationBench-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "AutomationBench-AA on the Ember 1.1 table. The 1.0, Haiku, and Luna cells match the 9 Nov post and are not copied.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 42.2,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec table. Ember 1.0 remains 37.8 on the 9 Nov file."
+        }
+      ]
+    },
+    {
+      "id": "agents-last-exam-meta-linux",
+      "name": "Agents' Last Exam (Meta Linux split)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "The 8 Dec Agents' Last Exam cell. Ember 1.0 61.6, Haiku 57.0, and Luna 57.1 match the 9 Nov Linux-split table, so this id is reused and those three cells are not copied.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 66.4,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec table. The post does not restate the Linux-split method. The match to the 9 Nov Ember 1.0 cell is why this id is reused."
+        }
+      ]
+    },
+    {
+      "id": "personal-superintelligence-index-2026-12-08",
+      "name": "Personal Superintelligence Index (8 Dec 2026 table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "8 Dec reprint. Not merged with the 9 Nov index, because Ember 1.0 is 46.7 here and 46.8 there, and GPT-6 Luna is 37.8 here and 37.0 there.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 50.6,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 46.7,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec reprint. The 9 Nov post printed 46.8."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 37.8,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec reprint. The 9 Nov post printed 37.0."
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "Max",
+          "score": 36.1,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "Matches the 9 Nov cell. Stored because the rest of this reprint does not match."
+        }
+      ]
+    },
+    {
+      "id": "agent-arena-index-meta",
+      "name": "Agent Arena Index (Meta Ember 1.1 table)",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Agent Arena Index Elo on the Ember 1.1 table. Not merged with Google's 1336 Neon point.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 1125,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "High",
+          "score": 1103,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "The table marks this cell high, not max."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 1100,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 1098,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-4-1-aa",
+      "name": "Terminal-Bench 4.1-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Terminal-Bench 4.1-AA as labeled on the Ember 1.1 table. Not Terminal-Bench 4.0 and not the cheating-adjusted leaderboard row.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 54.0,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec table. The -AA suffix is Meta's label."
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 41.9,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "Max",
+          "score": 33.3,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 12.6,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        }
+      ]
+    },
+    {
+      "id": "aa-coding-agents-index-2026-12",
+      "name": "AA Coding Agents Index (8 Dec 2026 table)",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "8 Dec Coding Agent Index-AA row. Not merged with the 9 Nov index, which printed Ember 46, Haiku 37, and Luna 31.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 46,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 40,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec Ember 1.0 cell. The 9 Nov post printed 46."
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "Max",
+          "score": 30,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 26,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        }
+      ]
+    },
+    {
+      "id": "frontiercode-2-0-1-aa",
+      "name": "FrontierCode 2.0.1-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "FrontierCode 2.0.1-AA on the Ember 1.1 table. Not FrontierCode 2.0-AA.",
+      "rows": [
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "Max",
+          "score": 34.9,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Matches the 9 Nov FrontierCode 2.0-AA cell. Kept here because the row is labeled 2.0.1."
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 29.7,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 27.0,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec Ember 1.0 cell. The 9 Nov 2.0-AA cell was 27.2."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 25.2,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Matches the 9 Nov FrontierCode 2.0-AA cell."
+        }
+      ]
+    },
+    {
+      "id": "arena-3d",
+      "name": "Arena-3D",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Arena-3D Elo on the Ember 1.1 table. Not AA-3D.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 1690,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "High",
+          "score": 1630,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "The table marks this cell high, not max."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 1586,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 1577,
+          "origin": "measured",
+          "sourceDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "gdp-pdf-aa",
+      "name": "GDP.pdf-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "GDP.pdf-AA on the Ember 1.1 table. The 1.0, Haiku, and Luna cells match the 9 Nov post and are not copied.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 27.4,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "8 Dec table. Ember 1.0 remains 22.8 on the 9 Nov file."
+        }
+      ]
+    },
+    {
+      "id": "osworld-2-1-partial",
+      "name": "OSWorld 2.1 (partial)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "OSWorld 2.1 partial score. The 1.0, Haiku, and Luna partial and binary cells match the 9 Nov post and are not copied.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 75.7,
+          "origin": "measured",
+          "sourceDate": "2026-12-08",
+          "note": "Partial score. The same cell prints a binary strict pass of 39.1%."
+        }
+      ]
+    },
+    {
+      "id": "vals-index-ember-1-1",
+      "name": "Vals Index (Ember 1.1 table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Vals Index row on the 8 Dec post. The version is not printed, so this is not v2.2 or v2.3.",
+      "rows": [
+        {
+          "modelId": "muse-ember-1-1",
+          "effort": "Max",
+          "score": 61.7,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "muse-ember",
+          "effort": "Max",
+          "score": 58.1,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "effort": "Max",
+          "score": 57.0,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "effort": "Max",
+          "score": 50.3,
+          "origin": "quoted",
+          "sourceDate": "2026-12-08",
+          "note": "Printed on the 8 Dec 2026 Muse Ember 1.1 evaluation table."
+        }
+      ]
+    }
+  ]
+}

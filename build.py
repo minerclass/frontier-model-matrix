@@ -210,7 +210,7 @@ def page(title: str, body: str, depth: int, current_nav: str = "") -> str:
   </main>
   <footer class="site-footer">
     <span>Published scores only · Never averages company claims with independent runs · Blank cells mean unpublished</span>
-    <span>Cursor compilation · Revision 3 (13 Nov 2026) · <a href="{HUB}">Frontier Benchmark Atlas</a></span>
+    <span>Cursor compilation · Revision 4 (12 Dec 2026) · <a href="{HUB}">Frontier Benchmark Atlas</a></span>
   </footer>
 </body>
 </html>
@@ -485,9 +485,9 @@ def render_index(models: dict, releases: list[dict], harnesses: list[dict], tota
 
     body = f"""
     <section class="sheet hero-sheet">
-      <span class="eyebrow">Frontier Benchmark Atlas · Cursor Visual Compilation · Revision 3</span>
-      <h1>September–November 2026 Frontier Model Atlas</h1>
-      <p class="lede">Interactive schematics and multi-source charts comparing Google's Gemini 4 Hydrogen, Carbon, and Argon, Anthropic's Claude Fable 5.2, Mythos 5.2, and 5.5 tiers, OpenAI's GPT-6 Astra, Sol, and GPT-6.1 Sol and Terra, Meta's Muse Wonder, Spark Open, and Ember, xAI's Grok 4.7, and leading open-weight models across vendor claims and independent runs.</p>
+      <span class="eyebrow">Frontier Benchmark Atlas · Cursor Visual Compilation · Revision 4</span>
+      <h1>September–December 2026 Frontier Model Atlas</h1>
+      <p class="lede">Interactive schematics and multi-source charts comparing Google's Gemini 4 Neon, Hydrogen, Carbon, and Argon, Anthropic's Claude Fable 5.2, Mythos 5.2, and 5.5 tiers, OpenAI's GPT-6.3 Astra, GPT-6.2 Astra and Sol, and the earlier GPT-6 and GPT-6.1 tiers, Meta's Muse Wonder, Spark Open, Ember, and Ember 1.1, xAI's Grok 4.7, and leading open-weight models across vendor claims and independent runs.</p>
       <div class="stat-strip">
         <div class="stat-card"><b>{len(models['models'])}</b><span>Models mapped</span></div>
         <div class="stat-card"><b>{len(harnesses)}</b><span>Publisher & evaluator harnesses</span></div>
@@ -498,7 +498,7 @@ def render_index(models: dict, releases: list[dict], harnesses: list[dict], tota
         <a class="jump-pill" href="#schematic">1 · Lineage & Routing Schematic</a>
         <a class="jump-pill" href="#dotplot">2 · Claims vs. Independent Dot-Plot</a>
         <a class="jump-pill" href="#pareto">3 · Cost vs. Score Pareto Frontier</a>
-        <a class="jump-pill" href="#timeline">4 · Sept–Nov Release Timeline</a>
+        <a class="jump-pill" href="#timeline">4 · Sept–Dec Release Timeline</a>
         <a class="jump-pill" href="#matrix">5 · Cross-Publisher Matrix</a>
       </div>
     </section>
@@ -516,7 +516,7 @@ def render_index(models: dict, releases: list[dict], harnesses: list[dict], tota
       <div class="section-head">
         <div>
           <span class="eyebrow">Station 1 · Architecture, Routing & Lineage</span>
-          <h2 id="h-schematic">How the September–November 2026 model families connect</h2>
+          <h2 id="h-schematic">How the September–December 2026 model families connect</h2>
           <p class="sub">Select any model card to inspect its role, release date, and claim-versus-independent benchmark profile, or to highlight it across the charts below.</p>
         </div>
         <span class="meta">Click a node to inspect &amp; spotlight</span>
@@ -589,7 +589,7 @@ def render_index(models: dict, releases: list[dict], harnesses: list[dict], tota
       <div class="section-head">
         <div>
           <span class="eyebrow">Station 4 · Chronology</span>
-          <h2 id="h-timeline">Releases &amp; benchmark updates (September–November 2026)</h2>
+          <h2 id="h-timeline">Releases &amp; benchmark updates (September–December 2026)</h2>
           <p class="sub">Each release links to the publisher or evaluator page where its primary figures are stored.</p>
         </div>
         <a href="harnesses/index.html" class="jump-pill">Browse all {len(harnesses)} harness pages →</a>
@@ -756,9 +756,9 @@ def write_figures(models: dict, harnesses: list[dict]) -> int:
                 })
     payload = {
         "compiler": "cursor",
-        "computer": "surface-arm",
-        "revision": 3,
-        "compiledOn": "2026-11-13",
+        "computer": "cloud",
+        "revision": 4,
+        "compiledOn": "2026-12-12",
         "brief": "Frontier Benchmark Atlas brief, surface-arm/claude-code, 2026-10-13",
         "hub": HUB,
         "figures": figures,

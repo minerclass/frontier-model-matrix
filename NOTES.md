@@ -1,8 +1,38 @@
-Written on: surface-arm · cursor · 2026-11-13
+Written on: cloud · cursor · 2026-12-12
 
 # Cursor compilation notes
 
-Revision 3. Prompt: Micah's 12–13 Nov 2026 instructions to update the model Atlas for Gemini 4 Hydrogen, Gemini 4 Carbon, and other recent frontier releases, set it up in dark mode with a toggle, and make it visual, continuing from the Frontier Benchmark Atlas brief (`HARNESS.md`). Revision 1 is commits `e4ba379` and `058c977`. Revision 2 is commit `b362d95` (13 Oct 2026).
+Revision 4. Prompt: Micah's 12 Dec 2026 request to update the Atlas with new model releases, continuing the Cursor compilation in this repository and the Frontier Benchmark Atlas brief (`HARNESS.md`). Revision 3 was written on surface-arm · cursor · 2026-11-13. Revision 1 is commits `e4ba379` and `058c977`. Revision 2 is commit `b362d95` (13 Oct 2026).
+
+## Who compiled Revision 4
+
+- Harness: cursor
+- Computer: cloud (Cursor cloud agent). This continues the surface-arm Cursor compilation rather than opening a second harness.
+- Model: Grok 4.7
+- Compile date: 2026-12-12
+
+## What changed in Revision 4
+
+1. **Gemini 4 Neon** (18 Nov 2026): Added `data/harnesses/google-neon-card.json` from the model card, the evaluation methodology page, and the Google launch post. API price on the launch post is $3 input, $0.15 cached input, and $15 output per million tokens.
+2. **GPT-6.2 Astra and GPT-6.2 Sol** (17 Nov 2026): Added `data/harnesses/openai-gpt-6-2.json`. The comparison charts on OpenAI's page did not render as numbers, so they were not transcribed. Prose absolutes that were stored are AA-3D (1,318 / 1,271 / 1,259 Elo) and AA-AnalystAgent (62.5% for Astra only).
+3. **GPT-6.3 Astra** (11 Dec 2026): Added `data/harnesses/openai-gpt-6-3.json` from the launch table, including Vals Index v2.3, AA Intelligence Index v5.0.2, and persistent-mode scores on two internal evaluations. Token prices are unchanged from GPT-6.2 Astra.
+4. **Muse Ember 1.1** (8 Dec 2026): Added `data/harnesses/meta-muse-ember-1-1.json` from Meta's blog table. Cells that reprint the 9 Nov Ember 1.0 table exactly were not copied again. The cost chart's unlabeled effort points were not paired up.
+
+CursorBench 4.0 was not replaced. Google cites two CursorBench 4.1 cells, and those stay on the Neon card as a citation rather than a new reading of cursor.com. Artificial Analysis and Vals were not re-read as full boards. Grok 4.8 still has no published scorecard on the pages read for this revision. The Axis Intelligence live monitor on 12 Dec 2026 did not list another frontier chat-model launch from OpenAI, Google, Anthropic, or xAI between Ember 1.1 and GPT-6.3 Astra. Lyria 3.5 is a music model and is out of scope.
+
+## What was read directly for Revision 4
+
+- https://deepmind.google/models/model-cards/gemini-4-neon/
+- https://deepmind.google/models/evals-methodology/gemini-4-neon
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+- https://openai.com/index/introducing-gpt-6-2-astra-sol/
+- https://openai.com/index/introducing-gpt-6-3-astra/
+- https://research.meta.ai/blog/muse-ember-1-1
+- https://axis-intelligence.com/ai-model-release-tracker/ (candidate list only; no figure was taken from it)
+
+## Revision 3
+
+Revision 3. Prompt: Micah's 12–13 Nov 2026 instructions to update the model Atlas for Gemini 4 Hydrogen, Gemini 4 Carbon, and other recent frontier releases, set it up in dark mode with a toggle, and make it visual, continuing from the Frontier Benchmark Atlas brief (`HARNESS.md`).
 
 ## Who compiled it
 
