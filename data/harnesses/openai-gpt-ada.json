@@ -1,0 +1,419 @@
+{
+  "id": "openai-gpt-ada",
+  "title": "GPT-Ada system card and Voyager post",
+  "publisher": "OpenAI",
+  "readOn": "2026-12-22",
+  "url": "https://deploymentsafety.openai.com/gpt-ada",
+  "kind": "Company claim",
+  "summary": "GPT-Ada, the first Voyager preview model, published 21 Dec 2026. Table 4 cybersecurity scores, OECI, and the Epoch and Vals figures the system card prints, plus GDPx from the Voyager post.",
+  "howItCompiles": [
+    "Table 4 reports GPT-Ada's best observed result across production reasoning settings and Persistent mode.",
+    "Internal Port on this card is Chrome renderer pass@1. The card says earlier system cards averaged V8 and Chrome, so those earlier Internal Port prints are not merged here.",
+    "Epoch and Vals figures are quoted from the system card's account of those evaluators."
+  ],
+  "limits": [
+    "No public token price was printed.",
+    "The Voyager post says GPT-Ada and GPT-6.3 Astra used Persistent mode on GDPx and Fable 5.2 and GPT-6.2 Astra used Max, but it prints only GPT-Ada 37.1 and Fable 5.2 15.6.",
+    "FrontierMath Erd\u0151s is stored as 25 solved of 68, unit problems, not as a derived percent.",
+    "The ForecastBench 14.5% error reduction is attributed to a candidate Voyager model, not named as GPT-Ada, and is not stored.",
+    "PCB Gym is described as the highest score without a printed number."
+  ],
+  "benchmarks": [
+    {
+      "id": "sec-bench-pro-openai-ada",
+      "name": "SEC-Bench Pro (GPT-Ada system card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Vulnerability reproduction pass@1 on OpenAI's GPT-Ada system card. GPT-6.2 Sol is printed as 88.34%, not the 88.3% on the Neon card.",
+      "rows": [
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 79.1,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-astra",
+          "score": 85.4,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 78.8,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 83.3,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 88.34,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 86.75,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 89.89,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-ada",
+          "score": 91.44,
+          "origin": "measured",
+          "note": "GPT-Ada system card Table 4, SEC-Bench Pro. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "exploitbench-v8-openai-ada",
+      "name": "ExploitBench V8 (GPT-Ada system card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Mean capability credit, five attempts per vulnerability.",
+      "rows": [
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 78.5,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-astra",
+          "score": 100,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 99.7,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 97.1,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 100,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 100,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 100,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-ada",
+          "score": 100,
+          "origin": "measured",
+          "note": "GPT-Ada system card Table 4, ExploitBench V8. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "exploitbench-internal-port-ada",
+      "name": "ExploitBench Internal Port (Chrome, GPT-Ada card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Chrome renderer arbitrary code execution pass@1. Not averaged with V8.",
+      "rows": [
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 15.0,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-astra",
+          "score": 50.0,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 46.7,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 45.0,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 56.7,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 60.0,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 90.0,
+          "origin": "quoted",
+          "note": "Earlier-model cell on the GPT-Ada system card Table 4. GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-ada",
+          "score": 95.0,
+          "origin": "measured",
+          "note": "GPT-Ada system card Table 4, Internal Port. Best observed result across tested production reasoning settings and Persistent mode.",
+          "effort": "Best observed",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "openai-oeci-v1-3",
+      "name": "OpenAI Epoch Capabilities Index v1.3",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "OpenAI's OECI v1.3. GPT-6.3 Astra is printed as 174.6 under the revised methodology.",
+      "rows": [
+        {
+          "modelId": "gpt-ada",
+          "score": 176.9,
+          "origin": "measured",
+          "note": "System card: 176.9, 90% bootstrap interval 170.9\u2013179.5, across 43 task groups.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 174.6,
+          "origin": "measured",
+          "note": "System card: under the revised methodology GPT-6.3 Astra scores 174.6.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "frontiermath-erdos-solved",
+      "name": "FrontierMath Erd\u0151s problems solved",
+      "unit": "problems",
+      "higherIsBetter": true,
+      "about": "Count of Lean solutions out of 68 problems, $300 budget per question, as reported by Epoch AI and printed on the GPT-Ada system card.",
+      "rows": [
+        {
+          "modelId": "gpt-ada",
+          "score": 25,
+          "origin": "quoted",
+          "note": "Epoch AI, cited on the system card: 25/68.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 7,
+          "origin": "quoted",
+          "note": "System card: prior record of 7/68 set by GPT-6.2 Astra.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "epoch-mirrorcode",
+      "name": "Mirrorcode",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Epoch AI long-horizon software engineering benchmark, cited on the GPT-Ada system card.",
+      "rows": [
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 99,
+          "origin": "quoted",
+          "note": "System card: Claude Fable 5.2 scoring 99%, saturating the benchmark.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-ada",
+          "score": 91,
+          "origin": "quoted",
+          "note": "System card: GPT-Ada scored 91% on Mirrorcode.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 68,
+          "origin": "quoted",
+          "note": "System card: GPT-6.2 Astra 68%.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "vals-rsi-index",
+      "name": "Vals RSI Index",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Vals AI index where 50 represents human-level performance on each task. The card prints scores out of 100.",
+      "rows": [
+        {
+          "modelId": "gpt-ada",
+          "score": 38.31,
+          "origin": "quoted",
+          "note": "Vals AI, cited on the system card: 38.31 out of 100.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 29.01,
+          "origin": "quoted",
+          "note": "Vals AI, cited on the system card: 29.01.",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "gdpx-chip-voyager",
+      "name": "GDPx chip-design portion",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "SemiAnalysis GDPx chip-design score printed on the Voyager post. The page does not print a percent sign.",
+      "rows": [
+        {
+          "modelId": "gpt-ada",
+          "score": 37.1,
+          "origin": "measured",
+          "note": "Voyager post: 37.1 in persistent mode.",
+          "effort": "Persistent",
+          "sourceUrl": "https://openai.com/index/voyager/",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 15.6,
+          "origin": "quoted",
+          "note": "Voyager post: Claude Fable 5.2 15.6. The post says Fable used Max reasoning.",
+          "effort": "Max",
+          "sourceUrl": "https://openai.com/index/voyager/",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "openai-riscv-cpu-pass",
+      "name": "64-bit RISC-V CPU designs meeting all criteria",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Internal OpenAI chip-design evaluation printed on the Voyager post.",
+      "rows": [
+        {
+          "modelId": "gpt-ada",
+          "score": 90,
+          "origin": "measured",
+          "note": "Voyager post: at maximum reasoning effort, 90% of designs met all three criteria. Passing designs averaged 5.0\u00d7 the reference core's estimated throughput; that multiple is not stored as a second score.",
+          "effort": "Max",
+          "sourceUrl": "https://openai.com/index/voyager/",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

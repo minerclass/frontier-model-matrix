@@ -1,0 +1,1089 @@
+{
+  "id": "cursorbench-4-1",
+  "title": "CursorBench 4.1",
+  "publisher": "Cursor",
+  "readOn": "2026-12-22",
+  "url": "https://cursor.com/cursorbench",
+  "kind": "Third-party agent harness",
+  "summary": "CursorBench 4.1 board read 22 Dec 2026: 106 model-and-effort rows. The 4.0 board from 12 Nov 2026 stays in cursorbench.json.",
+  "howItCompiles": [
+    "Each row is one model at one effort setting, with Cursor's cost, tokens, and steps per task.",
+    "Amazon Ergo is listed without an effort and is stored as Not named.",
+    "CursorBench 4.1 replaced 4.0 on 18 Nov 2026, according to the board changelog."
+  ],
+  "limits": [
+    "The 12 Nov 2026 CursorBench 4.0 rows are not rewritten. They remain the historical 4.0 board.",
+    "Google's 18 Nov Neon card cited CursorBench 4.1 before this board was re-read. Those two citation rows stay on the Neon card."
+  ],
+  "benchmarks": [
+    {
+      "id": "cursorbench-4.1",
+      "name": "CursorBench 4.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "CursorBench 4.1 board read 22 Dec 2026. Ambiguous multi-file tasks from real Cursor sessions.",
+      "rows": [
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 67.7,
+          "origin": "measured",
+          "costUsd": 11.36,
+          "tokens": 57249,
+          "steps": 86,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 65.4,
+          "origin": "measured",
+          "costUsd": 10.67,
+          "tokens": 136273,
+          "steps": 73,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 65.2,
+          "origin": "measured",
+          "costUsd": 8.12,
+          "tokens": 44536,
+          "steps": 80,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 64.4,
+          "origin": "measured",
+          "costUsd": 6.49,
+          "tokens": 22159,
+          "steps": 60,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 63.9,
+          "origin": "measured",
+          "costUsd": 15.62,
+          "tokens": 281635,
+          "steps": 111,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 63.7,
+          "origin": "measured",
+          "costUsd": 6.54,
+          "tokens": 88596,
+          "steps": 56,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 63.1,
+          "origin": "measured",
+          "costUsd": 6.44,
+          "tokens": 30190,
+          "steps": 66,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 62.8,
+          "origin": "measured",
+          "costUsd": 5.36,
+          "tokens": 23886,
+          "steps": 61,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 62.1,
+          "origin": "measured",
+          "costUsd": 4.27,
+          "tokens": 15757,
+          "steps": 50,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gemini-4-carbon",
+          "score": 61.5,
+          "origin": "measured",
+          "costUsd": 8.52,
+          "tokens": 114518,
+          "steps": 97,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 61.4,
+          "origin": "measured",
+          "costUsd": 8.09,
+          "tokens": 205981,
+          "steps": 113,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 61.3,
+          "origin": "measured",
+          "costUsd": 48.11,
+          "tokens": 541003,
+          "steps": 295,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 61.0,
+          "origin": "measured",
+          "costUsd": 3.25,
+          "tokens": 45108,
+          "steps": 24,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 60.9,
+          "origin": "measured",
+          "costUsd": 4.62,
+          "tokens": 69463,
+          "steps": 36,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gemini-4-carbon",
+          "score": 60.4,
+          "origin": "measured",
+          "costUsd": 7.22,
+          "tokens": 103189,
+          "steps": 83,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 58.9,
+          "origin": "measured",
+          "costUsd": 2.27,
+          "tokens": 29529,
+          "steps": 17,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 58.9,
+          "origin": "measured",
+          "costUsd": 6.24,
+          "tokens": 206904,
+          "steps": 148,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 58.8,
+          "origin": "measured",
+          "costUsd": 17.84,
+          "tokens": 194918,
+          "steps": 122,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 58.8,
+          "origin": "measured",
+          "costUsd": 3.17,
+          "tokens": 13362,
+          "steps": 47,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 58.6,
+          "origin": "measured",
+          "costUsd": 2.56,
+          "tokens": 33599,
+          "steps": 19,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 58.1,
+          "origin": "measured",
+          "costUsd": 11.88,
+          "tokens": 213070,
+          "steps": 144,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 57.7,
+          "origin": "measured",
+          "costUsd": 3.07,
+          "tokens": 47059,
+          "steps": 41,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 57.4,
+          "origin": "measured",
+          "costUsd": 2.01,
+          "tokens": 78188,
+          "steps": 46,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 57.3,
+          "origin": "measured",
+          "costUsd": 1.67,
+          "tokens": 37923,
+          "steps": 78,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 57.3,
+          "origin": "measured",
+          "costUsd": 4.57,
+          "tokens": 113807,
+          "steps": 77,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 57.0,
+          "origin": "measured",
+          "costUsd": 2.57,
+          "tokens": 81730,
+          "steps": 59,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 56.7,
+          "origin": "measured",
+          "costUsd": 6.54,
+          "tokens": 104901,
+          "steps": 95,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 56.5,
+          "origin": "measured",
+          "costUsd": 10.51,
+          "tokens": 108213,
+          "steps": 77,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 56.5,
+          "origin": "measured",
+          "costUsd": 1.86,
+          "tokens": 7355,
+          "steps": 37,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gemini-4-argon",
+          "score": 56.5,
+          "origin": "measured",
+          "costUsd": 9.14,
+          "tokens": 135038,
+          "steps": 118,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gemini-4-argon",
+          "score": 55.8,
+          "origin": "measured",
+          "costUsd": 7.64,
+          "tokens": 128231,
+          "steps": 101,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gemini-4-carbon",
+          "score": 55.0,
+          "origin": "measured",
+          "costUsd": 8.64,
+          "tokens": 48526,
+          "steps": 127,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 54.7,
+          "origin": "measured",
+          "costUsd": 2.04,
+          "tokens": 56819,
+          "steps": 46,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 54.6,
+          "origin": "measured",
+          "costUsd": 1.56,
+          "tokens": 61488,
+          "steps": 163,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 54.5,
+          "origin": "measured",
+          "costUsd": 3.87,
+          "tokens": 56162,
+          "steps": 64,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 54.4,
+          "origin": "measured",
+          "costUsd": 8.63,
+          "tokens": 342273,
+          "steps": 199,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 54.2,
+          "origin": "measured",
+          "costUsd": 5.01,
+          "tokens": 47678,
+          "steps": 40,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 53.8,
+          "origin": "measured",
+          "costUsd": 1.23,
+          "tokens": 24471,
+          "steps": 54,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 53.7,
+          "origin": "measured",
+          "costUsd": 1.57,
+          "tokens": 46013,
+          "steps": 36,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 53.4,
+          "origin": "measured",
+          "costUsd": 4.26,
+          "tokens": 40384,
+          "steps": 34,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 53.0,
+          "origin": "measured",
+          "costUsd": 1.06,
+          "tokens": 20196,
+          "steps": 52,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 51.1,
+          "origin": "measured",
+          "costUsd": 0.92,
+          "tokens": 25252,
+          "steps": 21,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 50.5,
+          "origin": "measured",
+          "costUsd": 0.79,
+          "tokens": 14394,
+          "steps": 46,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 50.0,
+          "origin": "measured",
+          "costUsd": 2.85,
+          "tokens": 39736,
+          "steps": 52,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 49.9,
+          "origin": "measured",
+          "costUsd": 3.13,
+          "tokens": 112299,
+          "steps": 87,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 49.4,
+          "origin": "measured",
+          "costUsd": 0.78,
+          "tokens": 25362,
+          "steps": 68,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "grok-4-7",
+          "score": 48.6,
+          "origin": "measured",
+          "costUsd": 10.19,
+          "tokens": 90268,
+          "steps": 110,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 48.5,
+          "origin": "measured",
+          "costUsd": 0.72,
+          "tokens": 19403,
+          "steps": 18,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "score": 48.4,
+          "origin": "measured",
+          "costUsd": 1.14,
+          "tokens": 344890,
+          "steps": 166,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gemini-4-argon",
+          "score": 47.9,
+          "origin": "measured",
+          "costUsd": 7.96,
+          "tokens": 40541,
+          "steps": 121,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "score": 47.1,
+          "origin": "measured",
+          "costUsd": 0.06,
+          "tokens": 54930,
+          "steps": 112,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 46.7,
+          "origin": "measured",
+          "costUsd": 0.55,
+          "tokens": 16969,
+          "steps": 52,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "amazon-ergo",
+          "score": 46.6,
+          "origin": "measured",
+          "costUsd": 1.57,
+          "tokens": 102180,
+          "steps": 188,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Not named"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 46.4,
+          "origin": "measured",
+          "costUsd": 1.28,
+          "tokens": 43606,
+          "steps": 45,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "score": 46.2,
+          "origin": "measured",
+          "costUsd": 0.05,
+          "tokens": 45276,
+          "steps": 98,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "grok-4-7",
+          "score": 46.0,
+          "origin": "measured",
+          "costUsd": 6.88,
+          "tokens": 65850,
+          "steps": 84,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "score": 45.8,
+          "origin": "measured",
+          "costUsd": 0.04,
+          "tokens": 36704,
+          "steps": 87,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 45.7,
+          "origin": "measured",
+          "costUsd": 1.57,
+          "tokens": 5407,
+          "steps": 43,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 45.5,
+          "origin": "measured",
+          "costUsd": 1.26,
+          "tokens": 19580,
+          "steps": 26,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 45.3,
+          "origin": "measured",
+          "costUsd": 0.78,
+          "tokens": 24094,
+          "steps": 29,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 45.2,
+          "origin": "measured",
+          "costUsd": 1.13,
+          "tokens": 26786,
+          "steps": 38,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "score": 45.2,
+          "origin": "measured",
+          "costUsd": 0.56,
+          "tokens": 149314,
+          "steps": 94,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 44.5,
+          "origin": "measured",
+          "costUsd": 0.71,
+          "tokens": 2948,
+          "steps": 33,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "grok-4-6",
+          "score": 44.3,
+          "origin": "measured",
+          "costUsd": 5.26,
+          "tokens": 58554,
+          "steps": 62,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 43.8,
+          "origin": "measured",
+          "costUsd": 1.41,
+          "tokens": 43088,
+          "steps": 48,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 43.6,
+          "origin": "measured",
+          "costUsd": 0.37,
+          "tokens": 11023,
+          "steps": 39,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 42.7,
+          "origin": "measured",
+          "costUsd": 1.43,
+          "tokens": 19497,
+          "steps": 32,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "grok-4-7",
+          "score": 42.5,
+          "origin": "measured",
+          "costUsd": 5.52,
+          "tokens": 41173,
+          "steps": 70,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "score": 42.5,
+          "origin": "measured",
+          "costUsd": 0.03,
+          "tokens": 28416,
+          "steps": 72,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 42.1,
+          "origin": "measured",
+          "costUsd": 0.86,
+          "tokens": 16963,
+          "steps": 36,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 41.9,
+          "origin": "measured",
+          "costUsd": 2.89,
+          "tokens": 56572,
+          "steps": 113,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 41.6,
+          "origin": "measured",
+          "costUsd": 0.82,
+          "tokens": 15429,
+          "steps": 35,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 41.4,
+          "origin": "measured",
+          "costUsd": 0.69,
+          "tokens": 11878,
+          "steps": 38,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "grok-4-6",
+          "score": 41.3,
+          "origin": "measured",
+          "costUsd": 4.28,
+          "tokens": 46330,
+          "steps": 52,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 40.9,
+          "origin": "measured",
+          "costUsd": 7.6,
+          "tokens": 40466,
+          "steps": 100,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "grok-4-6",
+          "score": 38.9,
+          "origin": "measured",
+          "costUsd": 2.59,
+          "tokens": 26374,
+          "steps": 40,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "muse-ember-1-1",
+          "score": 38.6,
+          "origin": "measured",
+          "costUsd": 0.02,
+          "tokens": 20240,
+          "steps": 57,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 38.4,
+          "origin": "measured",
+          "costUsd": 0.36,
+          "tokens": 5498,
+          "steps": 44,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "score": 37.5,
+          "origin": "measured",
+          "costUsd": 0.31,
+          "tokens": 77196,
+          "steps": 61,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 37.4,
+          "origin": "measured",
+          "costUsd": 4.32,
+          "tokens": 23921,
+          "steps": 58,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gpt-6-1-sol",
+          "score": 36.7,
+          "origin": "measured",
+          "costUsd": 0.43,
+          "tokens": 6377,
+          "steps": 34,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 34.9,
+          "origin": "measured",
+          "costUsd": 0.17,
+          "tokens": 4826,
+          "steps": 23,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 34.6,
+          "origin": "measured",
+          "costUsd": 2.33,
+          "tokens": 47142,
+          "steps": 96,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 34.3,
+          "origin": "measured",
+          "costUsd": 0.63,
+          "tokens": 19144,
+          "steps": 26,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "score": 34.2,
+          "origin": "measured",
+          "costUsd": 0.17,
+          "tokens": 43441,
+          "steps": 41,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 33.2,
+          "origin": "measured",
+          "costUsd": 3.0,
+          "tokens": 16319,
+          "steps": 44,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "grok-4-6",
+          "score": 33.1,
+          "origin": "measured",
+          "costUsd": 1.76,
+          "tokens": 16863,
+          "steps": 33,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "score": 32.8,
+          "origin": "measured",
+          "costUsd": 0.15,
+          "tokens": 71153,
+          "steps": 75,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Max"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 32.5,
+          "origin": "measured",
+          "costUsd": 0.39,
+          "tokens": 7070,
+          "steps": 54,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "None"
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 32.1,
+          "origin": "measured",
+          "costUsd": 1.97,
+          "tokens": 36562,
+          "steps": 85,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 31.8,
+          "origin": "measured",
+          "costUsd": 0.44,
+          "tokens": 13798,
+          "steps": 21,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "grok-4-7",
+          "score": 31.5,
+          "origin": "measured",
+          "costUsd": 2.73,
+          "tokens": 14493,
+          "steps": 42,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 31.3,
+          "origin": "measured",
+          "costUsd": 1.75,
+          "tokens": 32034,
+          "steps": 77,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "score": 31.0,
+          "origin": "measured",
+          "costUsd": 0.11,
+          "tokens": 40859,
+          "steps": 62,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Extra High"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 29.0,
+          "origin": "measured",
+          "costUsd": 0.21,
+          "tokens": 7941,
+          "steps": 15,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "score": 28.9,
+          "origin": "measured",
+          "costUsd": 0.1,
+          "tokens": 33026,
+          "steps": 56,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "High"
+        },
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 28.7,
+          "origin": "measured",
+          "costUsd": 1.97,
+          "tokens": 10554,
+          "steps": 34,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "claude-haiku-5-5",
+          "score": 27.8,
+          "origin": "measured",
+          "costUsd": 0.08,
+          "tokens": 23673,
+          "steps": 27,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 27.5,
+          "origin": "measured",
+          "costUsd": 1.13,
+          "tokens": 20673,
+          "steps": 58,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "score": 25.5,
+          "origin": "measured",
+          "costUsd": 0.07,
+          "tokens": 20108,
+          "steps": 46,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Medium"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 25.4,
+          "origin": "measured",
+          "costUsd": 0.17,
+          "tokens": 6210,
+          "steps": 13,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Minimal"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 23.9,
+          "origin": "measured",
+          "costUsd": 0.28,
+          "tokens": 10497,
+          "steps": 22,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-5-6-sol",
+          "score": 23.0,
+          "origin": "measured",
+          "costUsd": 0.98,
+          "tokens": 5206,
+          "steps": 22,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "muse-spark-1-3",
+          "score": 21.3,
+          "origin": "measured",
+          "costUsd": 0.69,
+          "tokens": 12789,
+          "steps": 42,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Minimal"
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "score": 15.6,
+          "origin": "measured",
+          "costUsd": 0.02,
+          "tokens": 4638,
+          "steps": 22,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "Low"
+        },
+        {
+          "modelId": "gpt-6-luna",
+          "score": 12.1,
+          "origin": "measured",
+          "costUsd": 0.1,
+          "tokens": 8001,
+          "steps": 96,
+          "note": "CursorBench 4.1 board read 22 Dec 2026.",
+          "effort": "None"
+        }
+      ]
+    }
+  ]
+}

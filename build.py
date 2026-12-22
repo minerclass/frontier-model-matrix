@@ -189,8 +189,8 @@ def page(title: str, body: str, depth: int, current_nav: str = "") -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-  <link rel="stylesheet" href="{prefix}assets/site.css?v=5">
-  <script src="{prefix}assets/site.js?v=5" defer></script>
+  <link rel="stylesheet" href="{prefix}assets/site.css?v=6">
+  <script src="{prefix}assets/site.js?v=6" defer></script>
 </head>
 <body>
   <header class="site">
@@ -210,7 +210,7 @@ def page(title: str, body: str, depth: int, current_nav: str = "") -> str:
   </main>
   <footer class="site-footer">
     <span>Published scores only · Never averages company claims with independent runs · Blank cells mean unpublished</span>
-    <span>Cursor compilation · Revision 4 (12 Dec 2026) · <a href="{HUB}">Frontier Benchmark Atlas</a></span>
+    <span>Cursor compilation · Revision 5 (22 Dec 2026) · <a href="{HUB}">Frontier Benchmark Atlas</a></span>
   </footer>
 </body>
 </html>
@@ -485,9 +485,9 @@ def render_index(models: dict, releases: list[dict], harnesses: list[dict], tota
 
     body = f"""
     <section class="sheet hero-sheet">
-      <span class="eyebrow">Frontier Benchmark Atlas · Cursor Visual Compilation · Revision 4</span>
+      <span class="eyebrow">Frontier Benchmark Atlas · Cursor Visual Compilation · Revision 5</span>
       <h1>September–December 2026 Frontier Model Atlas</h1>
-      <p class="lede">Interactive schematics and multi-source charts comparing Google's Gemini 4 Neon, Hydrogen, Carbon, and Argon, Anthropic's Claude Fable 5.2, Mythos 5.2, and 5.5 tiers, OpenAI's GPT-6.3 Astra, GPT-6.2 Astra and Sol, and the earlier GPT-6 and GPT-6.1 tiers, Meta's Muse Wonder, Spark Open, Ember, and Ember 1.1, xAI's Grok 4.7, and leading open-weight models across vendor claims and independent runs.</p>
+      <p class="lede">Interactive schematics and multi-source charts comparing Google's Gemini Helium, Neon, Hydrogen, Carbon, and Argon, Anthropic's Claude Opus 5.6, Sonnet 5.6, Fable 5.2, and the 5.5 tiers, OpenAI's GPT-Ada, GPT-6.3 Astra, and the GPT-6.2 and GPT-6.1 tiers, Meta's Muse Glimmer 1.5, Wonder, and Ember 1.1, xAI's Grok 4.7, and open-weight models including DeepSeek V4.1 Flash 1214 and Kimi K3.2 Flash.</p>
       <div class="stat-strip">
         <div class="stat-card"><b>{len(models['models'])}</b><span>Models mapped</span></div>
         <div class="stat-card"><b>{len(harnesses)}</b><span>Publisher & evaluator harnesses</span></div>
@@ -757,8 +757,8 @@ def write_figures(models: dict, harnesses: list[dict]) -> int:
     payload = {
         "compiler": "cursor",
         "computer": "cloud",
-        "revision": 4,
-        "compiledOn": "2026-12-12",
+        "revision": 5,
+        "compiledOn": "2026-12-22",
         "brief": "Frontier Benchmark Atlas brief, surface-arm/claude-code, 2026-10-13",
         "hub": HUB,
         "figures": figures,

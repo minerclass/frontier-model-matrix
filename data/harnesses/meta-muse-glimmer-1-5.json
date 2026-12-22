@@ -1,0 +1,1156 @@
+{
+  "id": "meta-muse-glimmer-1-5",
+  "title": "Muse Glimmer 1.5 evaluation table",
+  "publisher": "Meta",
+  "readOn": "2026-12-22",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "kind": "Company claim",
+  "summary": "Meta's 18 Dec 2026 table for Muse Glimmer 1.5, a 30B Apache 2.0 model. Glimmer 1.5 is xhigh; Glimmer 1.0 is high; the other three columns are xhigh.",
+  "howItCompiles": [
+    "Every printed cell on the evaluation table is stored, including comparison models that were not previously in this catalog.",
+    "Paired cells such as ScreenSpot Pro original / with Python are split into two benchmark ids.",
+    "A dash is left blank. Glimmer 1.0 Terminal-Bench-Science 0.0 is a printed zero and is stored.",
+    "The Artificial Analysis index chart does not label each point in the fetched table, so only the prose figure for Glimmer 1.5 is stored."
+  ],
+  "limits": [
+    "The evaluation methodology page for Glimmer 1.0 was not used to fill 1.5 cells.",
+    "Throughput and quantization tables are not capability scores and are not stored.",
+    "gdp-pdf-aa was previously stored without a percent sign on Meta's Ember table. This table also prints 26.8 without a percent sign; the existing unit is kept."
+  ],
+  "benchmarks": [
+    {
+      "id": "aa-briefcase-v1-1",
+      "name": "AA-Briefcase v1.1",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Briefcase Elo.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 1547,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Briefcase v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 480,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Briefcase v1.1.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 1263,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Briefcase v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 1391,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Briefcase v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 1485,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Briefcase v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "gdp-pdf-aa",
+      "name": "GDP.pdf-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "GDP.pdf as run by Artificial Analysis.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 26.8,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, GDP.pdf-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 10.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, GDP.pdf-AA.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 16.8,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, GDP.pdf-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 16.4,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, GDP.pdf-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 15.6,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, GDP.pdf-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "automationbench-aa",
+      "name": "AutomationBench-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "AutomationBench as run by Artificial Analysis.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 65.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AutomationBench-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 6.8,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AutomationBench-AA.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 41.8,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AutomationBench-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 48.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AutomationBench-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 57.9,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AutomationBench-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-science-0-1-aa",
+      "name": "Terminal-Bench-Science 0.1 (AA)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Terminal-Bench Science as run by Artificial Analysis.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 18.1,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench-Science 0.1 (AA).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 0.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench-Science 0.1 (AA).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 1.4,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench-Science 0.1 (AA).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 0.5,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench-Science 0.1 (AA).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 5.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench-Science 0.1 (AA).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "agents-last-exam-glimmer",
+      "name": "Agents' Last Exam (ALE v1.1), Glimmer table",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Meta's 18 Dec 2026 label. The table does not name the harness, so this is not merged with other ALE ids.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 39.7,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Agents' Last Exam (ALE v1.1), Glimmer table.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 13.2,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Agents' Last Exam (ALE v1.1), Glimmer table.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 20.7,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Agents' Last Exam (ALE v1.1), Glimmer table.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 24.8,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Agents' Last Exam (ALE v1.1), Glimmer table.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 28.9,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Agents' Last Exam (ALE v1.1), Glimmer table.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "deepswe-v1.1",
+      "name": "DeepSWE v1.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "DeepSWE v1.1.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 74.1,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, DeepSWE v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 4.4,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, DeepSWE v1.1.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 48.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, DeepSWE v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 49.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, DeepSWE v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 63.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, DeepSWE v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "frontiercode-aa-2-0-glimmer",
+      "name": "FrontierCode-AA 2.0 (Glimmer table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Meta prints FrontierCode-AA 2.0. Kept separate from OpenAI's FrontierCode-AA 2.0 print.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 26.2,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, FrontierCode-AA 2.0 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 1.3,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, FrontierCode-AA 2.0 (Glimmer table).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 15.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, FrontierCode-AA 2.0 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 14.9,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, FrontierCode-AA 2.0 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 16.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, FrontierCode-AA 2.0 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-4-1-aa",
+      "name": "Terminal-Bench 4.1-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Terminal-Bench 4.1 as run by Artificial Analysis.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 34.9,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench 4.1-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 0.5,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench 4.1-AA.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 5.6,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench 4.1-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 5.6,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench 4.1-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 21.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Terminal-Bench 4.1-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "osworld-2-1-glimmer",
+      "name": "OSWorld v2.1 (Glimmer table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Meta prints OSWorld v2.1 without saying partial or offline.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 32.1,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, OSWorld v2.1 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 1.9,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, OSWorld v2.1 (Glimmer table).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 10.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, OSWorld v2.1 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 22.4,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, OSWorld v2.1 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 17.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, OSWorld v2.1 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "screenspot-pro",
+      "name": "ScreenSpot Pro",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Original ScreenSpot Pro score, first number in Meta's paired cell.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 72.6,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 60.4,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 76.5,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 60.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 70.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "screenspot-pro-python",
+      "name": "ScreenSpot Pro with Python",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Second number in Meta's ScreenSpot Pro cell.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 83.9,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro with Python.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 53.7,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro with Python.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 87.7,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro with Python.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 43.3,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro with Python.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 71.4,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, ScreenSpot Pro with Python.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "chartography-no-tools",
+      "name": "Chartography (no tools)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Visual chart recognition without tools on the Argon card.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 29.8,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (no tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 13.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (no tools).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 22.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (no tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 14.5,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (no tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 20.5,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (no tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "chartography-with-tools",
+      "name": "Chartography (with tools)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Chartography with tools.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 78.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (with tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 13.5,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (with tools).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 72.5,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (with tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 51.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (with tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 67.7,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Chartography (with tools).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "video-mme-v2-glimmer",
+      "name": "VideoMME v2 (Glimmer table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Meta's VideoMME v2 row. Separate from Google's Video-MME-v2 group score.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 66.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, VideoMME v2 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 52.3,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, VideoMME v2 (Glimmer table).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 56.6,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, VideoMME v2 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 61.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, VideoMME v2 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 62.8,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, VideoMME v2 (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "omnilingual-gaia-en",
+      "name": "Omnilingual GAIA (English)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "First number in Meta's Omnilingual GAIA cell.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 84.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 73.2,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (English).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 72.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 72.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 78.3,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "omnilingual-gaia-non-en",
+      "name": "Omnilingual GAIA (non-English)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Second number in Meta's Omnilingual GAIA cell.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 73.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (non-English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 62.4,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (non-English).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 59.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (non-English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 61.3,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (non-English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 63.9,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Omnilingual GAIA (non-English).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "multiloko-search-em",
+      "name": "Multiloko with search, average EM",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "First number in Meta's Multiloko cell.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 74.9,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, average EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 58.9,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, average EM.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 73.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, average EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 60.7,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, average EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 46.3,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, average EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "multiloko-search-gap-em",
+      "name": "Multiloko with search, gap EM",
+      "unit": "percent",
+      "higherIsBetter": false,
+      "about": "Second number in Meta's Multiloko cell. Lower is better.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 46.4,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, gap EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 72.4,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, gap EM.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 49.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, gap EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 68.8,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, gap EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 66.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, Multiloko with search, gap EM.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hle-diamond-aa-glimmer",
+      "name": "HLE Diamond-AA (Glimmer table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Meta prints HLE Diamond-AA. Separate from the HLE-Diamond id used on Google cards.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 24.7,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, HLE Diamond-AA (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": 9.1,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, HLE Diamond-AA (Glimmer table).",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": 15.2,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, HLE Diamond-AA (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 15.3,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, HLE Diamond-AA (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 11.1,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, HLE Diamond-AA (Glimmer table).",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "aa-omniscience-v1-1",
+      "name": "AA-Omniscience v1.1",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Meta prints signed scores. Higher is better on this table only in the sense that less negative is better; the page does not say the unit.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": -5.9,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Omniscience v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "muse-glimmer",
+          "score": -32.0,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Omniscience v1.1.",
+          "effort": "High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "inkling-2-mini",
+          "score": -9.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Omniscience v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": -6.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Omniscience v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 2.0,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, AA-Omniscience v1.1.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mlcr-aa",
+      "name": "MLCR-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Meta's MLCR-AA row. Glimmer 1.0 and Inkling cells are dashes.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 23.3,
+          "origin": "measured",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, MLCR-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen-3-8-27b",
+          "score": 22.8,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, MLCR-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "qwen4-35b-a3b",
+          "score": 5.6,
+          "origin": "quoted",
+          "note": "Printed on Meta's 18 Dec 2026 Muse Glimmer 1.5 evaluation table, MLCR-AA.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "aa-intelligence-index-v5-0-2",
+      "name": "AA Intelligence Index v5.0.2",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Intelligence Index v5.0.2.",
+      "rows": [
+        {
+          "modelId": "muse-glimmer-1-5",
+          "score": 34,
+          "origin": "quoted",
+          "note": "Launch post prose: Artificial Analysis Intelligence Index v5.0.2, xhigh, 34 at 88.65M output tokens. Unlabeled chart rows were not paired to other models.",
+          "effort": "Extra High",
+          "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

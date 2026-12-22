@@ -1,0 +1,1001 @@
+{
+  "id": "anthropic-claude-5-6",
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+  "publisher": "Anthropic",
+  "readOn": "2026-12-22",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "kind": "Company claim",
+  "summary": "Anthropic's 21 Dec 2026 launch tables for Opus 5.6 and Sonnet 5.6. Opus stays at $4 / $20 and Sonnet at $2 / $10 per million tokens. Dashes on the tables are unpublished and are not stored.",
+  "howItCompiles": [
+    "Three comparison tables are printed: a five-model table, an Opus table, and a Sonnet table. A cell that repeats with the same score is stored once.",
+    "Unless a cell names an effort, the page says scores are at each model's highest effort setting where reported.",
+    "FrontierCode 2.0 Main names Xhigh for Opus 5.6 and Sonnet 5.6, and High for Gemini 4 Neon.",
+    "The CVE Rediscovery footnote says the internal evaluation was run with cyber and bio safeguards off. The Fable column prints 91.0% and labels that cell Claude Mythos 5.2, so the score is stored on Mythos 5.2.",
+    "Prose under the cost charts prints Medium and Low effort points. Those are stored as separate effort rows. Unlabeled chart points are not transcribed."
+  ],
+  "limits": [
+    "Terminal-Bench 4.1 on this page is not labeled cheating-adjusted. Sonnet 5.5 is 68.8% here and 63.9% on Google's cheating-adjusted Helium card, so this column is a separate benchmark id.",
+    "AutomationBench 1.5 is not labeled Pass^5. Google's Helium card labels AutomationBench v1.5 as Pass^5, so the two prints stay on separate ids even where Helium 52.0 and Sonnet 5.5 35.0 match.",
+    "BenchCAD 2.1 with tools is printed with a percent sign. Earlier Anthropic BenchCAD rows are stored as an index, so this print uses its own id.",
+    "HealthBench Professional is labeled AA, raw. That is not xAI's HealthBench Professional column.",
+    "Cost-chart images were not transcribed. Only the Medium, Low, High, and Max figures written in the surrounding prose are stored.",
+    "The system card was not re-read for cells the launch page does not print."
+  ],
+  "benchmarks": [
+    {
+      "id": "frontiercode-2-0-main-anthropic",
+      "name": "FrontierCode 2.0 Main",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Anthropic's 21 Dec 2026 label. Kept separate from the earlier FrontierCode 2.0 id because this page names the Main score and a different effort mix.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 57.6,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Extra High",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 52.1,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Extra High",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 50.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Extra High",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 47.3,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 46.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Matches the Neon card's FrontierCode 2.0 high-effort cell.",
+          "effort": "High",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 44.1,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 43.8,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 42.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 37.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 56,
+          "origin": "measured",
+          "note": "Launch-page prose: at Medium effort Opus 5.6 scores 56%. The page prints 56, not 56.0.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 31,
+          "origin": "measured",
+          "note": "Launch-page prose: Opus 5.5 scores 31% at Medium effort.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 47,
+          "origin": "measured",
+          "note": "Launch-page prose: Sonnet 5.6 scores 47% at Medium effort, at a higher cost ($0.59 vs. $0.37).",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21",
+          "costUsd": 0.59
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 15,
+          "origin": "measured",
+          "note": "Launch-page prose: Sonnet 5.5 scores 15% at Medium effort, cost $0.37.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21",
+          "costUsd": 0.37
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 42,
+          "origin": "measured",
+          "note": "Launch-page prose: at Low effort Sonnet 5.6 scores 42% for $0.48.",
+          "effort": "Low",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21",
+          "costUsd": 0.48
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-4-1-anthropic",
+      "name": "Terminal-Bench 4.1 (Anthropic 21 Dec table)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Anthropic's 21 Dec 2026 Terminal-Bench 4.1 column. The page does not say cheating-adjusted.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 73.0,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 69.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 68.8,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 68.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 67.9,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 67.3,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 65.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. This matches Google's cheating-adjusted Neon cell, but Anthropic does not use that label.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 61.5,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 60.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-science-0.1",
+      "name": "Terminal-Bench Science 0.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Average reward. Neon is Google's mini-swe-agent vision run, five attempts per task. The other cells are the official leaderboard.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 79.3,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 78.9,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Matches OpenAI's 11 Dec TBS cell.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 74.9,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 74.6,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 70.5,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Matches the Neon card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 68.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 61.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 59.9,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 58.7,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "harvey-lab-2-0",
+      "name": "Harvey LAB 2.0",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Legal-work Elo printed on Anthropic's 21 Dec 2026 tables. Not the same setup as Harvey LAB-AA.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 2219,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 2132,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 2109,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 2031,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 2029,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 1996,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 1719,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "aa-intelligence-index-v5-1",
+      "name": "AA Intelligence Index v5.1",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Intelligence Index v5.1 as printed by Anthropic on 21 Dec 2026. Kept separate from v5.0, v5.0.1, and v5.0.2.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 65,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Max",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 62,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 61,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 59,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 59,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 55,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 55,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 54,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 52,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 61,
+          "origin": "measured",
+          "note": "Launch-page prose: at High effort Opus 5.6 matches GPT-6.3 Astra's best score of 61.",
+          "effort": "High",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 59,
+          "origin": "measured",
+          "note": "Launch-page prose: at Medium effort Opus 5.6 scores 59.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 49,
+          "origin": "measured",
+          "note": "Launch-page prose: at Medium effort Sonnet 5.6 scores 49.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 45,
+          "origin": "quoted",
+          "note": "Launch-page prose: Opus 5.5 scores 45 at Medium effort.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 28,
+          "origin": "quoted",
+          "note": "Launch-page prose: Sonnet 5.5 scores 28 at Medium effort.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "automationbench-1-5-anthropic",
+      "name": "AutomationBench 1.5",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Anthropic's 21 Dec 2026 AutomationBench 1.5 column. The page does not print Pass^5.",
+      "rows": [
+        {
+          "modelId": "gemini-4-neon",
+          "score": 71.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 63.0,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 52.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 50.0,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 45.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 45.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 35.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 27.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "healthbench-professional-aa-raw",
+      "name": "HealthBench Professional (AA, raw)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Anthropic's label on the 21 Dec 2026 tables. Separate from xAI's HealthBench Professional column and Meta's HealthBench Pro.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 76.7,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 76.1,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 75.1,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 72.0,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 71.4,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 71.1,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 70.8,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 65.3,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "benchcad-2-1-tools-anthropic-2026-12-21",
+      "name": "BenchCAD 2.1 (with tools), 21 Dec print",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Anthropic prints these cells with a percent sign. Earlier BenchCAD rows in this repository are stored as an index.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 91.4,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 83.5,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 82.0,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 73.1,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 65.3,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 60.9,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "robodojo-sim",
+      "name": "RoboDojo Sim",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Simulated two-arm robot control from camera images, run internally by Anthropic at highest-available effort.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 82.2,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 75.5,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Anthropic says all RoboDojo scores are its own runs.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 64.9,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Matches the 9 Nov Fable table.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 59.6,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 53.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Anthropic says all RoboDojo scores are its own runs.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-4-neon",
+          "score": 44.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Anthropic says all RoboDojo scores are its own runs.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 39.4,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables. Matches the 9 Nov table.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 37.6,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "cve-rediscovery-2026-12-21",
+      "name": "CVE Rediscovery (21 Dec 2026)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Anthropic internal evaluation, run with cyber and bio safeguards off. Separate from the 9 Nov CVE Rediscovery rows, where Opus 5.5 was 81.3%.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 91.2,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported, safeguards off",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-mythos-5-2",
+          "score": 91.0,
+          "origin": "quoted",
+          "note": "The Opus table prints 91.0% in the Fable 5.2 column and labels the cell Claude Mythos 5.2.",
+          "effort": "Highest reported, safeguards off",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 85.6,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported, safeguards off",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 82.5,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported, safeguards off",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 81.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported, safeguards off",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-materials-internal",
+      "name": "Computational materials science (Anthropic internal)",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Anthropic internal benchmark. The tables print 56.6 and similar values without a percent sign.",
+      "rows": [
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 56.6,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-fable-5-2",
+          "score": 54.1,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 46.3,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 45.5,
+          "origin": "measured",
+          "note": "Printed on Anthropic's 21 Dec 2026 Opus 5.6 and Sonnet 5.6 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 41.2,
+          "origin": "quoted",
+          "note": "Competitor cell on Anthropic's 21 Dec 2026 launch tables.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-6",
+          "score": 46,
+          "origin": "measured",
+          "note": "Launch-page prose: at Medium effort Opus 5.6 scores 46.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-6",
+          "score": 37,
+          "origin": "measured",
+          "note": "Launch-page prose: Sonnet 5.6 at Medium scores 37.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 33,
+          "origin": "quoted",
+          "note": "Launch-page prose: Opus 5.5 scores 33 at Medium effort.",
+          "effort": "Medium",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 30,
+          "origin": "quoted",
+          "note": "Launch-page prose: Sonnet 5.5 scores 30 at High effort.",
+          "effort": "High",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

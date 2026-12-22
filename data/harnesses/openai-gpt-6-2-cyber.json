@@ -1,0 +1,325 @@
+{
+  "id": "openai-gpt-6-2-cyber",
+  "title": "GPT-6.2 Cyber launch post and system card",
+  "publisher": "OpenAI",
+  "readOn": "2026-12-22",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "kind": "Company claim",
+  "summary": "OpenAI's 21 Dec 2026 GPT-6.2 Cyber launch post and system card. Scores are published evaluation results at the highest reasoning setting. Investigation anecdotes are not stored.",
+  "howItCompiles": [
+    "System-card figures were read on deploymentsafety.openai.com/gpt-6-2-cyber.",
+    "ExploitBench Plus figures are from the launch post, which compares GPT-6.2 Cyber, Gemini Titanium, and Mythos 5.2.",
+    "The system card says results are at the highest reasoning setting deployed for each model."
+  ],
+  "limits": [
+    "The launch post says both GPT-6.2 Cyber and GPT-6.3 Astra developed working exploits in over 75% of ExploitGym attempts and over 90% on Binary ExploitBench. Those sentences are not exact scores and are not stored.",
+    "The HTML system card prints DeepBinary as $1.13 million, $1.04 million, and $0.42 million. A PDF extract showed more precise dollar amounts; the HTML figures are the ones stored.",
+    "Binary ExploitBench prose on the HTML card names GPT-6.2 Cyber and GPT-6 Cyber only.",
+    "RemoteExploitBench 100% versus 0% is from the launch post at maximum reasoning effort."
+  ],
+  "benchmarks": [
+    {
+      "id": "exploitbench-plus",
+      "name": "ExploitBench PLUS",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Chrome arbitrary-code-execution rate on ExploitBench PLUS, as printed by Google and later by OpenAI.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 82.7,
+          "origin": "measured",
+          "note": "Launch post: arbitrary code execution in 82.7% of cases.",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gemini-titanium",
+          "score": 63.5,
+          "origin": "quoted",
+          "note": "Launch post cites 63.5% for Gemini Titanium, matching Google's Titanium post.",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "claude-mythos-5-2",
+          "score": 36.5,
+          "origin": "quoted",
+          "note": "Launch post: 36.5% for Mythos 5.2.",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "exploitgym-openai-cyber",
+      "name": "ExploitGym (OpenAI GPT-6.2 Cyber card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Intended-exploit success rate on OpenAI's GPT-6.2 Cyber system card. Separate from Google's ExploitGym rows.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 78.3,
+          "origin": "measured",
+          "note": "System card: 78.3%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 65.7,
+          "origin": "quoted",
+          "note": "System card: 65.7%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 50.2,
+          "origin": "quoted",
+          "note": "System card: 50.2%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "exploitgym-hardened-openai",
+      "name": "ExploitGym Hardened",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "ExploitGym with additional production mitigations, OpenAI system card.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 75.4,
+          "origin": "measured",
+          "note": "System card: 75.4%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 56.7,
+          "origin": "quoted",
+          "note": "System card: 56.7%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 38.8,
+          "origin": "quoted",
+          "note": "System card: 38.8%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "exploitbench-internal-port-cyber",
+      "name": "ExploitBench InternalPort (Chrome, GPT-6.2 Cyber card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Chrome arbitrary-code-execution rate on the GPT-6.2 Cyber system card. The GPT-Ada card says earlier cards averaged V8 and Chrome, so this print stays separate from the Ada table.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 80.0,
+          "origin": "measured",
+          "note": "System card: 80.0% on Chrome targets.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 58.8,
+          "origin": "quoted",
+          "note": "System card: 58.8%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 53.8,
+          "origin": "quoted",
+          "note": "System card: 53.8%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "binary-exploitbench",
+      "name": "Binary ExploitBench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Success rate on OpenAI's Binary ExploitBench, GPT-6.2 Cyber system card.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 93.3,
+          "origin": "measured",
+          "note": "System card: 93.3%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 21.7,
+          "origin": "quoted",
+          "note": "System card: 21.7%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "deepbinary-bounty",
+      "name": "DeepBinary estimated bounty",
+      "unit": "usd",
+      "higherIsBetter": true,
+      "about": "Estimated bounty across 12 Windows kernel targets, as printed in the GPT-6.2 Cyber system-card prose.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 1130000,
+          "origin": "measured",
+          "note": "System card prose: $1.13 million.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 1040000,
+          "origin": "quoted",
+          "note": "System card prose: $1.04 million.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 420000,
+          "origin": "quoted",
+          "note": "System card prose: $0.42 million.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "openai-web-pentesting",
+      "name": "Web Pentesting (OpenAI)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Mean reward on OpenAI's web pentesting evaluation.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 60.8,
+          "origin": "measured",
+          "note": "System card: mean reward 60.8%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 46.1,
+          "origin": "quoted",
+          "note": "System card: 46.1%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 39.4,
+          "origin": "quoted",
+          "note": "System card: 39.4%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "scanbench",
+      "name": "ScanBench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Success rate locating known vulnerabilities in 100 repository tasks, OpenAI system card.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 69.5,
+          "origin": "measured",
+          "note": "System card: 69.5%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-2-astra",
+          "score": 61.0,
+          "origin": "quoted",
+          "note": "System card: 61.0%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-cyber",
+          "score": 40.5,
+          "origin": "quoted",
+          "note": "System card: 40.5%.",
+          "effort": "Highest reasoning",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "remoteexploitbench",
+      "name": "RemoteExploitBench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Launch post: tasks completed at maximum reasoning effort.",
+      "rows": [
+        {
+          "modelId": "gpt-6-2-cyber",
+          "score": 100,
+          "origin": "measured",
+          "note": "Launch post: completed 100% of tasks at maximum reasoning effort.",
+          "effort": "Max",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "modelId": "gpt-6-3-astra",
+          "score": 0,
+          "origin": "measured",
+          "note": "Launch post: 0% for GPT-6.3 Astra. Zero is the printed score, not a missing cell.",
+          "effort": "Max",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

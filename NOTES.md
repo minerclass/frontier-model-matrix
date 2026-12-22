@@ -1,6 +1,51 @@
-Written on: cloud · cursor · 2026-12-12
+Written on: cloud · cursor · 2026-12-22
 
 # Cursor compilation notes
+
+Revision 5. Prompt: Micah's 22 Dec 2026 request to update the model atlas, continuing the Cursor compilation and the Frontier Benchmark Atlas brief (`HARNESS.md`).
+
+## Who compiled Revision 5
+
+- Harness: cursor
+- Computer: cloud
+- Model: Grok 4.7
+- Compile date: 2026-12-22
+
+## What changed in Revision 5
+
+1. **Claude Opus 5.6 and Sonnet 5.6** (21 Dec 2026): `data/harnesses/anthropic-claude-5-6.json` from Anthropic's launch tables. Terminal-Bench 4.1 on that page is not the cheating-adjusted Google column. CVE Rediscovery is a new id because Opus 5.5 is 81.2% here and 81.3% on the 9 Nov table.
+2. **Gemini Helium** (18 Dec 2026): `data/harnesses/google-helium-card.json` from the model card, methodology page, and launch post. ALE uses ALE-Claw, so it is not merged with the Neon card's Antigravity ALE row.
+3. **Gemini Titanium** (16 Dec 2026): `data/harnesses/google-titanium.json`. WebExploitBench is a relative claim only, so no absolute was derived.
+4. **GPT-6.2 Cyber** (21 Dec 2026): `data/harnesses/openai-gpt-6-2-cyber.json` from the launch post and system card. Only printed evaluation scores are stored.
+5. **GPT-Ada** (21 Dec 2026): `data/harnesses/openai-gpt-ada.json` from the system card and Voyager post. No public price was printed.
+6. **Muse Glimmer 1.5** (18 Dec 2026): `data/harnesses/meta-muse-glimmer-1-5.json`. The comparison table is stored in full, including Inkling 2 Mini and two Qwen models.
+7. **DeepSeek V4.1 Flash 1214**: `data/harnesses/deepseek-v4-1-flash-1214.json`. The card prints no calendar date. The release date used here is 14 Dec 2026 from Hugging Face and DeepSeek's API news slug.
+8. **Kimi K3.2 Flash** (22 Dec 2026): `data/harnesses/moonshot-kimi-k3-2-flash.json`. Blog charts did not render. Platform-page scores are stored without an assumed unit.
+9. **CursorBench 4.1**: `data/harnesses/cursorbench-4-1.json`, 106 rows read from cursor.com/cursorbench on 22 Dec 2026. The 4.0 board is unchanged.
+10. **GLM 5.4**: added to the model list. The 23 Nov 2026 research blog and the docs page print no benchmark table, so no score is stored.
+
+Grok 4.8 still has no published scorecard on the pages read. Voice, music, image, video, and transcription releases since 12 Dec 2026 are out of scope. Artificial Analysis and Vals full boards were not re-read. Axis Intelligence and other trackers were used only to find primary URLs.
+
+## What was read directly for Revision 5
+
+- https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- https://deepmind.google/models/model-cards/gemini-helium/
+- https://deepmind.google/models/evals-methodology/gemini-helium
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- https://openai.com/index/introducing-gpt-6-2-cyber
+- https://deploymentsafety.openai.com/gpt-6-2-cyber
+- https://deploymentsafety.openai.com/gpt-ada
+- https://openai.com/index/voyager/
+- https://research.meta.ai/blog/muse-glimmer-1-5
+- https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+- https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+- https://www.kimi.ai/blog/kimi-k3-2-flash
+- https://z.ai/blog/glm-5.4
+- https://docs.z.ai/guides/llm/glm-5.4
+- https://cursor.com/cursorbench
+
+## Revision 4
 
 Revision 4. Prompt: Micah's 12 Dec 2026 request to update the Atlas with new model releases, continuing the Cursor compilation in this repository and the Frontier Benchmark Atlas brief (`HARNESS.md`). Revision 3 was written on surface-arm · cursor · 2026-11-13. Revision 1 is commits `e4ba379` and `058c977`. Revision 2 is commit `b362d95` (13 Oct 2026).
 

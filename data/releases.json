@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Revision 5: December model releases and CursorBench 4.1",
+    "harness": "anthropic-claude-5-6",
+    "note": "Adds Claude Opus 5.6 and Sonnet 5.6, Gemini Helium, Gemini Titanium, GPT-6.2 Cyber, GPT-Ada, Muse Glimmer 1.5, DeepSeek V4.1 Flash 1214, Kimi K3.2 Flash, and the CursorBench 4.1 board. GLM 5.4 is listed with no score because the pages read print no benchmark table."
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Kimi K3.2 Flash",
+    "harness": "moonshot-kimi-k3-2-flash",
+    "note": "Platform-page scores only. Launch-blog charts did not render as numbers."
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "harness": "anthropic-claude-5-6",
+    "note": "Anthropic launch tables. Opus $4 / $20, Sonnet $2 / $10."
+  },
+  {
+    "date": "2026-12-21",
+    "title": "GPT-6.2 Cyber",
+    "harness": "openai-gpt-6-2-cyber",
+    "note": "Daybreak Red cybersecurity model. Scores from the launch post and system card."
+  },
+  {
+    "date": "2026-12-21",
+    "title": "GPT-Ada",
+    "harness": "openai-gpt-ada",
+    "note": "Voyager preview model. No public token price printed."
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Gemini Helium",
+    "harness": "google-helium-card",
+    "note": "Adapted from Hydrogen. $1.50 / $7.50 per million tokens."
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Muse Glimmer 1.5",
+    "harness": "meta-muse-glimmer-1-5",
+    "note": "30B Apache 2.0 local model. Evaluation table stored in full."
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Gemini Titanium",
+    "harness": "google-titanium",
+    "note": "Fairwind Beacon cybersecurity model. Only prose absolutes stored."
+  },
+  {
+    "date": "2026-12-14",
+    "title": "DeepSeek V4.1 Flash 1214",
+    "harness": "deepseek-v4-1-flash-1214",
+    "note": "Model card table. Calendar date taken from Hugging Face lastModified and DeepSeek's API news slug, because the card itself prints no date."
+  },
+  {
     "date": "2026-12-12",
     "title": "Revision 4: Neon, GPT-6.2, GPT-6.3, and Muse Ember 1.1",
     "harness": "google-neon-card",
@@ -31,7 +85,7 @@
   },
   {
     "date": "2026-11-13",
-    "title": "Revision 3: visual atlas, dark-mode toggle & Oct–Nov frontier update",
+    "title": "Revision 3: visual atlas, dark-mode toggle & Oct\u2013Nov frontier update",
     "harness": "cursorbench",
     "note": "Adds interactive lineage schematics, claims-vs-independent dot-plots, cost-vs-score Pareto charts, and a default dark-mode toggle; updates CursorBench 4.0 and adds Gemini 4 Carbon, Gemini 4 Hydrogen, Claude Fable 5.2, GPT-6.1 Terra, Muse Ember, Muse Spark Open, Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017, AA v5.0/MKA, and Vals v2.2."
   },

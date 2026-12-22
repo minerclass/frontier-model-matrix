@@ -85,25 +85,30 @@
     {
       lab: "Google",
       title: "Google DeepMind · Gemini 4 family",
-      note: "Argon → Carbon → Hydrogen",
+      note: "Argon → Carbon → Neon, Hydrogen → Helium, Titanium for cyber",
       chains: [
         [
           { id: "gemini-3-8-flash", date: "2 Sep", tag: "Prior Flash" },
           { id: "gemini-4-argon", date: "13 Oct", tag: "$4/$20 · Frontier" },
           { id: "gemini-4-carbon", date: "10 Nov GA", tag: "$4/$20 ($2/$10 promo) · Deep reasoning" },
-          { id: "gemini-4-hydrogen", date: "12 Nov", tag: "$1.50/$7.50 · Fast agentic" }
+          { id: "gemini-4-neon", date: "18 Nov", tag: "$3/$15 · High-frequency" },
+          { id: "gemini-4-hydrogen", date: "12 Nov", tag: "$1.50/$7.50 · Fast agentic" },
+          { id: "gemini-helium", date: "18 Dec", tag: "$1.50/$7.50 · From Hydrogen" },
+          { id: "gemini-titanium", date: "16 Dec", tag: "$6/$30 · Fairwind Beacon" }
         ]
       ]
     },
     {
       lab: "Anthropic",
-      title: "Anthropic · Claude 5.5 & Fable / Mythos 5.2",
-      note: "Daily-driver 5.5 tiers + high-compute Fable/Mythos",
+      title: "Anthropic · Claude 5.6, 5.5, and Fable / Mythos 5.2",
+      note: "Opus 5.6 and Sonnet 5.6 sit beside the 5.5 tiers and Fable/Mythos",
       chains: [
         [
           { id: "claude-haiku-5-5", date: "7 Oct", tag: "$0.10/$0.50 · Subagent" },
           { id: "claude-sonnet-5-5", date: "28 Sep", tag: "$2/$10 · Everyday" },
-          { id: "claude-opus-5-5", date: "22 Sep", tag: "$4/$20 · Daily driver" }
+          { id: "claude-sonnet-5-6", date: "21 Dec", tag: "$2/$10 · Free default" },
+          { id: "claude-opus-5-5", date: "22 Sep", tag: "$4/$20 · Daily driver" },
+          { id: "claude-opus-5-6", date: "21 Dec", tag: "$4/$20 · Daily driver" }
         ],
         [
           { id: "claude-fable-5-1", date: "1 Sep", tag: "$10/$50 · Prior Fable" },
@@ -126,7 +131,12 @@
           { id: "gpt-5-6-terra", date: "Prior", tag: "$2/$12 · Prior Terra" },
           { id: "gpt-6-1-sol", date: "29 Sep", tag: "Work & Codex" },
           { id: "gpt-6-1-terra", date: "26 Oct", tag: "$1/$5 · Fast CUA & coding" },
-          { id: "gpt-6-cyber", date: "5 Nov", tag: "Vetted cyber" }
+          { id: "gpt-6-cyber", date: "5 Nov", tag: "Vetted cyber" },
+          { id: "gpt-6-2-sol", date: "17 Nov", tag: "$2/$10 · Work and Codex" },
+          { id: "gpt-6-2-astra", date: "17 Nov", tag: "$8/$40 · Frontier" },
+          { id: "gpt-6-3-astra", date: "11 Dec", tag: "$8/$40 · Flagship" },
+          { id: "gpt-6-2-cyber", date: "21 Dec", tag: "Daybreak Red" },
+          { id: "gpt-ada", date: "21 Dec", tag: "Voyager preview" }
         ]
       ]
     },
@@ -142,7 +152,10 @@
         [
           { id: "muse-wonder", date: "12 Oct", tag: "$4/$20 · API & Muse Code" },
           { id: "muse-wonder-full", date: "12 Oct", tag: "Muse Code Power/Max" },
-          { id: "muse-ember", date: "9 Nov", tag: "$0.10/$0.50 · Distilled" }
+          { id: "muse-ember", date: "9 Nov", tag: "$0.10/$0.50 · Distilled" },
+          { id: "muse-ember-1-1", date: "8 Dec", tag: "$0.07/$0.35 after 15 Dec" },
+          { id: "muse-glimmer", date: "10 Aug", tag: "30B open weights" },
+          { id: "muse-glimmer-1-5", date: "18 Dec", tag: "30B · Apache 2.0" }
         ]
       ]
     },
@@ -165,8 +178,11 @@
       chains: [
         [
           { id: "deepseek-v4-1-flash-1017", date: "17 Oct", tag: "MIT · CursorBench & AA" },
+          { id: "deepseek-v4-1-flash-1214", date: "14 Dec", tag: "MIT · Claude Code harness" },
           { id: "kimi-k3-1-pro", date: "23 Oct", tag: "2.8T/104B · $2/$10" },
+          { id: "kimi-k3-2-flash", date: "22 Dec", tag: "$0.30/$1.20 planned" },
           { id: "glm-5-3", date: "Sep", tag: "Z.AI agent tier" },
+          { id: "glm-5-4", date: "2 Dec API", tag: "No score table read" },
           { id: "composer-2-5", date: "Sep", tag: "Cursor native agent" }
         ]
       ]
@@ -185,21 +201,21 @@
     },
     {
       key: "cb4",
-      label: "CursorBench 4.0 (Shared Coding Harness — Effort Spread)",
-      benchIds: ["cursorbench-4.0"],
+      label: "CursorBench 4.1 (Shared Coding Harness — Effort Spread)",
+      benchIds: ["cursorbench-4.1"],
       unit: "percent",
       min: 10,
-      max: 65,
-      note: "Ambiguous multi-file coding tasks in Cursor across reasoning effort levels (12 Nov 2026 90-row board plus three preserved 13 Oct rows)."
+      max: 70,
+      note: "Ambiguous multi-file coding tasks in Cursor across reasoning effort levels. Board read 22 Dec 2026, 106 rows. The 4.0 board stays on its own harness page."
     },
     {
       key: "aav5",
-      label: "AA Intelligence Index v5.0 (Composite Index)",
-      benchIds: ["aa-intelligence-index-v5-0"],
+      label: "AA Intelligence Index v5.1 (Composite Index)",
+      benchIds: ["aa-intelligence-index-v5-1"],
       unit: "index",
       min: 20,
       max: 70,
-      note: "Artificial Analysis's 9-benchmark private/held-out v5.0 index (launched 27 Oct 2026; live 12 Nov 2026 leaderboard plus lab citations)."
+      note: "Artificial Analysis Intelligence Index v5.1 as printed on the Helium card and Anthropic's 21 Dec 2026 tables. Kept separate from v5.0."
     },
     {
       key: "vals",

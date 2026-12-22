@@ -1,0 +1,174 @@
+{
+  "id": "moonshot-kimi-k3-2-flash",
+  "title": "Kimi K3.2 Flash platform page",
+  "publisher": "Moonshot AI",
+  "readOn": "2026-12-22",
+  "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+  "kind": "Company claim",
+  "summary": "Kimi K3.2 Flash, released 22 Dec 2026. The launch blog's comparison charts did not render as numbers. The platform page prints single-model scores and the planned price $0.30 / $1.20 / $0.006 cached.",
+  "howItCompiles": [
+    "Only scores printed in the platform-page prose are stored.",
+    "The page does not print a unit, so each figure uses unit score and says so in the note."
+  ],
+  "limits": [
+    "The 22 Dec 2026 launch blog says a performance section exists, but the fetched page did not include chart values.",
+    "No comparison model scores were printed on the pages read.",
+    "An Artificial Analysis model page was not used. The platform page does not print an Intelligence Index score.",
+    "The API was not yet generally available on the page read."
+  ],
+  "benchmarks": [
+    {
+      "id": "apex-agents-kimi-flash",
+      "name": "APEX-Agents",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Kimi platform page. Unit not printed.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 76.2,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: APEX-Agents 76.2. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "automationbench-aa",
+      "name": "AutomationBench-AA",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "AutomationBench as run by Artificial Analysis.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 76.0,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: AutomationBench-AA 76.0. Stored on the existing percent id; the Kimi page itself does not print a percent sign. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "gdp-pdf-v1-1-aa-kimi",
+      "name": "GDP.pdf v1.1 - AA",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Kimi's label. Unit not printed. Separate from GDP.pdf-AA rows that do not name v1.1.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 49.0,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: GDP.pdf v1.1 - AA 49.0. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "swe-sweep-kimi-flash",
+      "name": "SWE-sweep (Kimi K3.2 Flash page)",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Kimi platform page. Harness and unit not printed.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 13.8,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: SWE-sweep 13.8. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "kimi-coding-bench-3-3b",
+      "name": "Kimi Coding Bench 3.3b",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Internal Kimi benchmark. Unit not printed.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 74.0,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: Kimi Coding Bench 3.3b 74.0. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "kimi-finance-bench-research",
+      "name": "Kimi Finance Bench-Research",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Internal Kimi benchmark. Unit not printed.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 61.7,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: Kimi Finance Bench-Research 61.7. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "gpqa-diamond-kimi-flash",
+      "name": "GPQA-Diamond (Kimi K3.2 Flash page)",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Kimi platform page. Unit not printed.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 93.2,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: GPQA-Diamond 93.2. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "mmmu-pro-kimi-flash",
+      "name": "MMMU-Pro (Kimi K3.2 Flash page)",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Kimi platform page. Unit not printed. Not assumed to be the vision-only MMMU-Pro row.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 83.9,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: MMMU-Pro 83.9. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "osworld-2-1-kimi-flash",
+      "name": "OSWorld v2.1 (Kimi K3.2 Flash page)",
+      "unit": "score",
+      "higherIsBetter": true,
+      "about": "Kimi platform page. Unit and subset not printed.",
+      "rows": [
+        {
+          "modelId": "kimi-k3-2-flash",
+          "score": 82.1,
+          "origin": "measured",
+          "note": "Kimi API platform page, 22 Dec 2026: OSWorld v2.1 82.1. The page does not print a unit or an effort for this figure.",
+          "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

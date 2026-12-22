@@ -1,0 +1,308 @@
+{
+  "id": "deepseek-v4-1-flash-1214",
+  "title": "DeepSeek V4.1 Flash 1214 model card",
+  "publisher": "DeepSeek",
+  "readOn": "2026-12-22",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "kind": "Company claim",
+  "summary": "DeepSeek's model card for DeepSeek-V4.1-Flash-1214. The card does not print a calendar date. Hugging Face lastModified is 14 Dec 2026.",
+  "howItCompiles": [
+    "The five-row comparison table is stored in full, including MiniMax M4.",
+    "Coding-agent benchmarks for 1214 use the Claude Code harness.",
+    "OSWorld cells marked with an asterisk are the official offline subset. Unmarked cells are cited from official reports, so the row notes say which is which."
+  ],
+  "limits": [
+    "Terminal-Bench 4.1 on this card is not labeled cheating-adjusted. Opus 5.5 is 66.4 here and 65.8 on Google's cheating-adjusted Neon card, so this table stays on its own id.",
+    "SWE-sweep and Terminal-Bench Science 0.1 on this card do not name one harness for every column.",
+    "THU-ResearchMath is a private Tsinghua benchmark of 65 problems.",
+    "The DeepSWE wall-clock chart did not print scores in the fetched page.",
+    "Hugging Face community eval rows below the card were not copied; they are not the model card table."
+  ],
+  "benchmarks": [
+    {
+      "id": "terminal-bench-4-1-deepseek-1214",
+      "name": "Terminal-Bench 4.1 (DeepSeek 1214 card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "DeepSeek's 1214 card. Not labeled cheating-adjusted.",
+      "rows": [
+        {
+          "modelId": "deepseek-v4-1-flash-1214",
+          "score": 61.1,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "deepseek-v4-1-flash-1017",
+          "score": 39.2,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "minimax-m4",
+          "score": 56.6,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "kimi-k3-1-pro",
+          "score": 68.2,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 61.5,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 66.4,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-science-0.1-deepseek-1214",
+      "name": "Terminal-Bench Science 0.1 (DeepSeek 1214 card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "DeepSeek's 1214 card. Harness is not named for every column.",
+      "rows": [
+        {
+          "modelId": "deepseek-v4-1-flash-1214",
+          "score": 46.5,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "deepseek-v4-1-flash-1017",
+          "score": 11.3,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "minimax-m4",
+          "score": 42.9,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "kimi-k3-1-pro",
+          "score": 38.1,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 67.1,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 63.3,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "swe-sweep-deepseek-1214",
+      "name": "SWE-sweep (DeepSeek 1214 card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "DeepSeek's 1214 card. The footnote names Claude Code for 1214 coding-agent benchmarks and does not name the harness for every comparison cell.",
+      "rows": [
+        {
+          "modelId": "deepseek-v4-1-flash-1214",
+          "score": 13.1,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "deepseek-v4-1-flash-1017",
+          "score": 4.9,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "minimax-m4",
+          "score": 3.9,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "kimi-k3-1-pro",
+          "score": 2.9,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 11.6,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 10.1,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "osworld-2-1-deepseek-1214",
+      "name": "OSWorld V2.1 (DeepSeek 1214 card)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Mixed print: starred cells are the 82-task offline subset; unmarked cells are cited from official reports.",
+      "rows": [
+        {
+          "modelId": "deepseek-v4-1-flash-1214",
+          "score": 83.3,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness. Starred: official offline subset, 82 tasks without internet access.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "deepseek-v4-1-flash-1017",
+          "score": 74.9,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness. Starred: official offline subset, 82 tasks without internet access.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "minimax-m4",
+          "score": 80.0,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness. Unstarred: cited from the model's official report.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "kimi-k3-1-pro",
+          "score": 79.6,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness. Unstarred: cited from the model's official report.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 75.5,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness. Starred: official offline subset, 82 tasks without internet access.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 87.2,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness. Starred: official offline subset, 82 tasks without internet access.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "thu-researchmath",
+      "name": "THU-ResearchMath",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Private Tsinghua University benchmark of 65 research-level mathematics problems, as printed on the DeepSeek card. The card does not print a percent sign; the values are stored as printed.",
+      "rows": [
+        {
+          "modelId": "deepseek-v4-1-flash-1214",
+          "score": 65.7,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "deepseek-v4-1-flash-1017",
+          "score": 42.7,
+          "origin": "measured",
+          "note": "Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "minimax-m4",
+          "score": 44.3,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "kimi-k3-1-pro",
+          "score": 53.9,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "gpt-6-2-sol",
+          "score": 86.2,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "modelId": "claude-opus-5-5",
+          "score": 81.3,
+          "origin": "quoted",
+          "note": "Comparison cell on DeepSeek's 1214 card. Printed on the DeepSeek-V4.1-Flash-1214 model card. Coding-agent benchmarks for 1214 use the Claude Code harness.",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sourceDate": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

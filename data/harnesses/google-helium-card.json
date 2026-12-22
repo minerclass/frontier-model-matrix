@@ -1,0 +1,596 @@
+{
+  "id": "google-helium-card",
+  "title": "Gemini Helium model card and launch post",
+  "publisher": "Google DeepMind",
+  "readOn": "2026-12-22",
+  "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+  "kind": "Company claim",
+  "summary": "Gemini Helium comparison table published 18 Dec 2026, plus scores the same day's launch post prints that are not in that table. Helium is adapted from Hydrogen and priced at $1.50 input and $7.50 output per million tokens.",
+  "howItCompiles": [
+    "The comparison table is the 18 Dec 2026 model card. Methodology is deepmind.google/models/evals-methodology/gemini-helium, read 22 Dec 2026.",
+    "Gemini scores are pass@1 and use the highest-scoring thinking level unless the methodology names another one. Agents' Last Exam uses high thinking for Hydrogen and xhigh for GPT-6.1 Terra and Sonnet 5.5. Video-MME-v2 reports Hydrogen at high. GraphWalks reports Sonnet 5.5 at high.",
+    "Competitor cells are the provider's number or a public leaderboard unless the methodology says Google computed them.",
+    "Launch-post scores that are not on the card are AA-Briefcase Elo, Code Arena WebDev, Agent Arena Index, and TrustyWebBench v1.8."
+  ],
+  "limits": [
+    "Terminal-Bench 4.1 on the card is cheating-adjusted. That is not Anthropic's 21 Dec Terminal-Bench 4.1 column.",
+    "Agents' Last Exam on this card uses the ALE-Claw harness. The Neon card's ALE row used Antigravity-CLI, so the Helium card stays on its own id.",
+    "AutomationBench v1.5 on the card is Pass^5 from Zapier's v1.5.3 leaderboard. Anthropic's AutomationBench 1.5 column does not print that label.",
+    "The launch post's safety rates are not copied. The post does not set them in a comparison table.",
+    "AA-Briefcase says +190 Elo over Hydrogen but does not print Hydrogen's Elo, so Hydrogen is left blank.",
+    "A full Artificial Analysis or Vals board was not re-read. Index cells are the ones these Google pages print."
+  ],
+  "benchmarks": [
+    {
+      "id": "aa-intelligence-index-v5-1",
+      "name": "AA Intelligence Index v5.1",
+      "unit": "index",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Intelligence Index v5.1 as printed on the Helium card.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 55,
+          "origin": "measured",
+          "note": "Artificial Analysis v5.1, cited on the card. The launch post says xhigh.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 52,
+          "origin": "quoted",
+          "note": "Artificial Analysis, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 50,
+          "origin": "measured",
+          "note": "Artificial Analysis, cited on the Helium card. The launch post repeats 50.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 47,
+          "origin": "quoted",
+          "note": "Artificial Analysis, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "swe-sweep-mini",
+      "name": "SWE-sweep (mini-SWE)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Subtask-weighted reward across 100 tasks on the mini-SWE harness.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 9.1,
+          "origin": "measured",
+          "note": "Self-computed on mini-swe-agent, single attempt. The launch post repeats 9.1% at xhigh.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 6.2,
+          "origin": "quoted",
+          "note": "Official public leaderboard at maximum effort, cited by the Helium methodology.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 6.1,
+          "origin": "quoted",
+          "note": "Official public leaderboard at maximum effort, cited by the Helium methodology.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 5.3,
+          "origin": "measured",
+          "note": "Launch post and card. Methodology says lower thinking levels were self-computed; the card cell is the printed comparison value.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "swe-sweep-antigravity",
+      "name": "SWE-sweep (Antigravity CLI)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Google's Antigravity CLI harness with parallel subagents, subtask-weighted reward.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 18.9,
+          "origin": "measured",
+          "note": "Self-computed in Antigravity CLI. The launch post repeats 18.9%.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 13.5,
+          "origin": "measured",
+          "note": "Self-computed in Antigravity CLI, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-4-1",
+      "name": "Terminal-Bench 4.1 (cheating-adjusted)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Cheating-adjusted Terminal-Bench 4.1. Neon is Artificial Analysis in Antigravity-CLI 1.5.9. The other two cells are the official public leaderboard.",
+      "rows": [
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 63.9,
+          "origin": "quoted",
+          "note": "Official leaderboard in Claude Code, cited by the Helium methodology. Cheating-adjusted.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-helium",
+          "score": 60.0,
+          "origin": "measured",
+          "note": "Self-computed in Antigravity CLI, averaged over 5 attempts. Cheating-adjusted.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 59.7,
+          "origin": "measured",
+          "note": "Self-computed in Antigravity CLI, averaged over 5 attempts. Cheating-adjusted.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 53.3,
+          "origin": "quoted",
+          "note": "Official leaderboard in Codex, cited by the Helium methodology. Cheating-adjusted.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "agents-last-exam-v1-1-ale-claw",
+      "name": "Agents' Last Exam v1.1 (ALE-Claw)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Averaged rubric score on the 122-task v1.1 set, default ALE-Claw harness, 5-hour window. Separate from the Neon card's Antigravity-CLI ALE row.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 74.3,
+          "origin": "measured",
+          "note": "Self-computed in ALE-Claw. The launch post repeats 74.3%.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 68.8,
+          "origin": "quoted",
+          "note": "Google's ALE-Claw run at xhigh, which the methodology says beat max.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 67.3,
+          "origin": "measured",
+          "note": "Google's ALE-Claw run at high thinking, which the methodology says beat the other settings.",
+          "effort": "High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 65.0,
+          "origin": "quoted",
+          "note": "Google's ALE-Claw run at xhigh.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "automationbench-v1-5-pass5",
+      "name": "AutomationBench v1.5 (Pass^5)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Zapier AutomationBench v1.5.3 Pass^5 headline rate, cited on the Helium card.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 52.0,
+          "origin": "measured",
+          "note": "Zapier leaderboard, cited on the card. The launch post repeats 52.0%.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 44.0,
+          "origin": "measured",
+          "note": "Zapier leaderboard, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 35.0,
+          "origin": "quoted",
+          "note": "Zapier leaderboard, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 24.0,
+          "origin": "quoted",
+          "note": "Zapier leaderboard, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mka-climb-wsr",
+      "name": "MKA (Climb WSR)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Multimodal Knowledge Agent weighted satisfaction rate.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 53.8,
+          "origin": "measured",
+          "note": "Artificial Analysis leaderboard, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 53.4,
+          "origin": "measured",
+          "note": "Self-computed, per the Helium methodology.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 52.0,
+          "origin": "quoted",
+          "note": "Artificial Analysis leaderboard, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 43.8,
+          "origin": "quoted",
+          "note": "Artificial Analysis leaderboard, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "video-mme-v2-google",
+      "name": "Video-MME-v2 (Google, no tools)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Group score, self-computed by Google without tools. Helium and Hydrogen use video and audio; Terra and Sonnet 5.5 use visual frames only.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 64.6,
+          "origin": "measured",
+          "note": "Self-computed, video and audio, no tools.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 64.1,
+          "origin": "measured",
+          "note": "Self-computed at high thinking, which the methodology says beat xhigh.",
+          "effort": "High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 56.7,
+          "origin": "quoted",
+          "note": "Google's run with visual frames only.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 49.0,
+          "origin": "quoted",
+          "note": "Google's run with visual frames only.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "graphwalks-256k-1m",
+      "name": "GraphWalks (256k to 1M, BFS F1)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Long-context GraphWalks row on the Argon card.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 86.8,
+          "origin": "measured",
+          "note": "Self-computed on 200 problems. The launch post repeats 86.8%.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 77.9,
+          "origin": "quoted",
+          "note": "Google's run at high reasoning effort, which the methodology says beat max.",
+          "effort": "High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 76.0,
+          "origin": "quoted",
+          "note": "Self-computed by Google, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 58.5,
+          "origin": "measured",
+          "note": "Self-computed by Google. The launch post repeats 58.5%.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-science-0.1",
+      "name": "Terminal-Bench Science 0.1",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Average reward. Neon is Google's mini-swe-agent vision run, five attempts per task. The other cells are the official leaderboard.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 61.0,
+          "origin": "measured",
+          "note": "Self-computed in Antigravity CLI, averaged over 3 attempts. The card labels the row Native harness.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 59.9,
+          "origin": "quoted",
+          "note": "Claude Sonnet 5.5 system card, Claude Code, cited by the Helium methodology.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 58.3,
+          "origin": "quoted",
+          "note": "OpenAI release blog, cited by the Helium methodology.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 52.9,
+          "origin": "measured",
+          "note": "Self-computed in Antigravity CLI, averaged over 3 attempts.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hle-diamond",
+      "name": "HLE-Diamond",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "HLE-Diamond from the Artificial Analysis leaderboard, cited on the Neon card.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 64.7,
+          "origin": "measured",
+          "note": "Artificial Analysis, cited on the card. The launch post repeats 64.7% at xhigh.",
+          "effort": "Extra High",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 58.8,
+          "origin": "measured",
+          "note": "Artificial Analysis, cited on the Helium card. The launch post repeats 58.8%.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "claude-sonnet-5-5",
+          "score": 53.3,
+          "origin": "quoted",
+          "note": "Artificial Analysis, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gpt-6-1-terra",
+          "score": 47.3,
+          "origin": "quoted",
+          "note": "Artificial Analysis, cited on the Helium card.",
+          "effort": "Highest reported",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "aa-briefcase-v1-1",
+      "name": "AA-Briefcase v1.1",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Artificial Analysis Briefcase Elo.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 1753,
+          "origin": "quoted",
+          "note": "Launch post: AA-Briefcase, xhigh, 1,753 Elo, rank #4. Hydrogen's Elo is not printed.",
+          "effort": "Extra High",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "code-arena-webdev",
+      "name": "Code Arena: WebDev",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Arena Code Arena WebDev leaderboard, as printed on the Helium launch post.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 1755,
+          "origin": "quoted",
+          "note": "Launch post: 1,755 Elo, 56 points over Hydrogen.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 1699,
+          "origin": "quoted",
+          "note": "Launch post: Hydrogen 1,699 Elo.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "agent-arena-index-google",
+      "name": "Agent Arena Index",
+      "unit": "elo",
+      "higherIsBetter": true,
+      "about": "Agent Arena Index as cited by Google.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 1284,
+          "origin": "quoted",
+          "note": "Launch post: Agent Arena Index 1,284 at xhigh.",
+          "effort": "Extra High",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 1265,
+          "origin": "quoted",
+          "note": "Launch post: Hydrogen 1,265.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "trustywebbench-v1-8",
+      "name": "TrustyWebBench v1.8",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Google internal evaluation of whether a model generates secure code from the start.",
+      "rows": [
+        {
+          "modelId": "gemini-helium",
+          "score": 7.5,
+          "origin": "measured",
+          "note": "Launch post internal evaluation.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "modelId": "gemini-4-hydrogen",
+          "score": 1.5,
+          "origin": "measured",
+          "note": "Launch post internal evaluation.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "sourceDate": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

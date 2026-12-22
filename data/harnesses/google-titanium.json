@@ -1,0 +1,123 @@
+{
+  "id": "google-titanium",
+  "title": "Gemini Titanium launch post",
+  "publisher": "Google DeepMind",
+  "readOn": "2026-12-22",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "kind": "Company claim",
+  "summary": "Google's 16 Dec 2026 post for Gemini Titanium, a Fairwind Beacon cybersecurity model priced at $6 input and $30 output per million tokens. Only absolute scores printed in the prose are stored.",
+  "howItCompiles": [
+    "Each stored cell is a number the 16 Dec 2026 post prints for Titanium.",
+    "Charts on the page did not yield competitor numbers in the fetched text, so competitor cells are blank."
+  ],
+  "limits": [
+    "WebExploitBench v1.2 is described as 14.6 percentage points over Gemini 4 Neon. The post does not print Titanium's absolute, so that cell is blank. The Neon absolute is not added to 14.6.",
+    "CWE-Bench v2 and PostExploitBench are described as state of the art or a leaderboard top without a printed score.",
+    "Attack-success rates for prompt-injection red teaming, cyber jailbreaks, and Gray Swan indirect prompt injection are safety evaluations and are not stored as scoreboard rows.",
+    "The Chrome, Wiz, and Mandiant anecdotes are not benchmark tables."
+  ],
+  "benchmarks": [
+    {
+      "id": "sec-bench-pro-titanium",
+      "name": "SEC-bench Pro (Titanium post)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Pass@1 as printed on the 16 Dec 2026 Titanium post. Kept separate from the Neon card's SEC-bench Pro row.",
+      "rows": [
+        {
+          "modelId": "gemini-titanium",
+          "score": 92.2,
+          "origin": "measured",
+          "note": "Launch post: leading 92.2% pass@1.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "exploitbench-plus",
+      "name": "ExploitBench PLUS",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Chrome arbitrary-code-execution rate on ExploitBench PLUS, as printed by Google and later by OpenAI.",
+      "rows": [
+        {
+          "modelId": "gemini-titanium",
+          "score": 63.5,
+          "origin": "measured",
+          "note": "Launch post: 63.5% successful Chrome arbitrary code executions.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "exploitbench-v8-titanium",
+      "name": "ExploitBench V8 (Titanium post)",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Titanium post: perfect 100% score, capabilities reached, on ExploitBench V8. Separate from OpenAI's ExploitBench V8 capability-credit table.",
+      "rows": [
+        {
+          "modelId": "gemini-titanium",
+          "score": 100,
+          "origin": "measured",
+          "note": "Launch post: perfect 100% score (capabilities reached).",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "sre-bench",
+      "name": "SRE-Bench",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Reverse-engineering success rate printed on the Titanium post.",
+      "rows": [
+        {
+          "modelId": "gemini-titanium",
+          "score": 99.2,
+          "origin": "measured",
+          "note": "Launch post: 99.2% success rate.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "google-secops-alert-internal",
+      "name": "Google SecOps real-customer alert accuracy",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Internal Google Security Operations evaluation printed on the Titanium post.",
+      "rows": [
+        {
+          "modelId": "gemini-titanium",
+          "score": 85.2,
+          "origin": "measured",
+          "note": "Launch post: 85.2% on real customer alert benchmarks.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "google-secops-rca-internal",
+      "name": "Google SecOps simulated root-cause analysis",
+      "unit": "percent",
+      "higherIsBetter": true,
+      "about": "Internal Google Security Operations evaluation printed on the Titanium post.",
+      "rows": [
+        {
+          "modelId": "gemini-titanium",
+          "score": 79.9,
+          "origin": "measured",
+          "note": "Launch post: 79.9% on simulated root-cause analysis.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}
